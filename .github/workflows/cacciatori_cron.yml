@@ -50,4 +50,8 @@ jobs:
           git config --global user.name "Cacciatori Bot — Immobiliare Giancani"
           git config --global user.email "bot@immobiliaregiancani.it"
           git add -A "*cacciatore_db.json"
-          git diff --staged --quiet || (git commit -m "chore(cacciatori): aggiornamento database immobili [skip ci] — Immobiliare Giancani" && git push)
+          if ! git diff --staged --quiet; then
+            git commit -m "chore(cacciatori): aggiornamento database immobili [skip ci] — Immobiliare Giancani"
+          fi
+          git pull --rebase --autostash origin main || (git rebase --abort 2>/dev/null || true; git pull -s recursive -X ours origin main)
+          git push origin main
