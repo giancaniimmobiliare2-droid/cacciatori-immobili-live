@@ -21772,7 +21772,7 @@
       "timestamp": "2026-12-03T19:08:51.456615",
       "storico_prezzi": [
         {
-          "data": "2026-12-05",
+          "data": "2026-12-06",
           "prezzo": "Su richiesta"
         }
       ],
@@ -21784,7 +21784,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "giorni_allo_sblocco": 0,
-      "ultimo_rilevamento": "2026-12-05T20:36:02.112172"
+      "ultimo_rilevamento": "2026-12-06T02:24:01.906806"
     },
     "SUB-939d7dad0335": {
       "id": "SUB-939d7dad0335",
@@ -21816,7 +21816,7 @@
       "timestamp": "2026-12-03T19:08:51.457171",
       "storico_prezzi": [
         {
-          "data": "2026-12-05",
+          "data": "2026-12-06",
           "prezzo": "Su richiesta"
         }
       ],
@@ -21828,7 +21828,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "giorni_allo_sblocco": 0,
-      "ultimo_rilevamento": "2026-12-05T20:36:02.112508"
+      "ultimo_rilevamento": "2026-12-06T02:24:01.907207"
     },
     "SUB-822e455df578": {
       "id": "SUB-822e455df578",
@@ -21860,7 +21860,7 @@
       "timestamp": "2026-12-03T19:08:51.457543",
       "storico_prezzi": [
         {
-          "data": "2026-12-05",
+          "data": "2026-12-06",
           "prezzo": "Su richiesta"
         }
       ],
@@ -21872,7 +21872,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "giorni_allo_sblocco": 0,
-      "ultimo_rilevamento": "2026-12-05T20:36:02.112742"
+      "ultimo_rilevamento": "2026-12-06T02:24:01.907461"
     },
     "SUB-ac993256e825": {
       "id": "SUB-ac993256e825",
@@ -21904,7 +21904,7 @@
       "timestamp": "2026-12-03T19:08:51.457826",
       "storico_prezzi": [
         {
-          "data": "2026-12-05",
+          "data": "2026-12-06",
           "prezzo": "Su richiesta"
         }
       ],
@@ -21916,7 +21916,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "giorni_allo_sblocco": 0,
-      "ultimo_rilevamento": "2026-12-05T20:36:02.112925"
+      "ultimo_rilevamento": "2026-12-06T02:24:01.907656"
     },
     "SUB-1c370d326c38": {
       "id": "SUB-1c370d326c38",
@@ -21948,7 +21948,7 @@
       "timestamp": "2026-12-03T19:08:51.458125",
       "storico_prezzi": [
         {
-          "data": "2026-12-05",
+          "data": "2026-12-06",
           "prezzo": "Su richiesta"
         }
       ],
@@ -21960,7 +21960,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "giorni_allo_sblocco": 0,
-      "ultimo_rilevamento": "2026-12-05T20:36:02.113120"
+      "ultimo_rilevamento": "2026-12-06T02:24:01.907884"
     },
     "SUB-abc17871f3ff": {
       "id": "SUB-abc17871f3ff",
@@ -21992,7 +21992,7 @@
       "timestamp": "2026-12-03T19:08:51.458483",
       "storico_prezzi": [
         {
-          "data": "2026-12-05",
+          "data": "2026-12-06",
           "prezzo": "Su richiesta"
         }
       ],
@@ -22004,7 +22004,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "giorni_allo_sblocco": 0,
-      "ultimo_rilevamento": "2026-12-05T20:36:02.113335"
+      "ultimo_rilevamento": "2026-12-06T02:24:01.908108"
     },
     "SUB-1c0c85c885bb": {
       "id": "SUB-1c0c85c885bb",
@@ -22036,7 +22036,7 @@
       "timestamp": "2026-12-03T19:08:51.458742",
       "storico_prezzi": [
         {
-          "data": "2026-12-05",
+          "data": "2026-12-06",
           "prezzo": "Su richiesta"
         }
       ],
@@ -22048,7 +22048,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "giorni_allo_sblocco": 0,
-      "ultimo_rilevamento": "2026-12-05T20:36:02.113527"
+      "ultimo_rilevamento": "2026-12-06T02:24:01.908276"
     },
     "SUB-c72934b18c9c": {
       "id": "SUB-c72934b18c9c",
@@ -22080,7 +22080,7 @@
       "timestamp": "2026-12-03T19:08:51.459053",
       "storico_prezzi": [
         {
-          "data": "2026-12-05",
+          "data": "2026-12-06",
           "prezzo": "Su richiesta"
         }
       ],
@@ -22092,7 +22092,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "giorni_allo_sblocco": 0,
-      "ultimo_rilevamento": "2026-12-05T20:36:02.113752"
+      "ultimo_rilevamento": "2026-12-06T02:24:01.908491"
     },
     "SUB-adc0337b54ce": {
       "id": "SUB-adc0337b54ce",
@@ -22124,7 +22124,7 @@
       "timestamp": "2026-12-03T19:08:51.459373",
       "storico_prezzi": [
         {
-          "data": "2026-12-05",
+          "data": "2026-12-06",
           "prezzo": "Su richiesta"
         }
       ],
@@ -22136,7 +22136,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "giorni_allo_sblocco": 0,
-      "ultimo_rilevamento": "2026-12-05T20:36:02.113960"
+      "ultimo_rilevamento": "2026-12-06T02:24:01.908699"
     },
     "SUB-6189b8750cbb": {
       "id": "SUB-6189b8750cbb",
@@ -22168,7 +22168,7 @@
       "timestamp": "2026-12-03T19:08:51.459671",
       "storico_prezzi": [
         {
-          "data": "2026-12-05",
+          "data": "2026-12-06",
           "prezzo": "Su richiesta"
         }
       ],
@@ -22180,7 +22180,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "giorni_allo_sblocco": 0,
-      "ultimo_rilevamento": "2026-12-05T20:36:02.114191"
+      "ultimo_rilevamento": "2026-12-06T02:24:01.908925"
     },
     "SUB-23d6d0f46e92": {
       "id": "SUB-23d6d0f46e92",
@@ -22212,7 +22212,7 @@
       "timestamp": "2026-12-03T19:08:51.459961",
       "storico_prezzi": [
         {
-          "data": "2026-12-05",
+          "data": "2026-12-06",
           "prezzo": "Su richiesta"
         }
       ],
@@ -22224,7 +22224,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "giorni_allo_sblocco": 0,
-      "ultimo_rilevamento": "2026-12-05T20:36:02.114397"
+      "ultimo_rilevamento": "2026-12-06T02:24:01.909125"
     },
     "SUB-d7ef9e13469f": {
       "id": "SUB-d7ef9e13469f",
@@ -22256,7 +22256,7 @@
       "timestamp": "2026-12-03T19:08:51.460488",
       "storico_prezzi": [
         {
-          "data": "2026-12-05",
+          "data": "2026-12-06",
           "prezzo": "Su richiesta"
         }
       ],
@@ -22268,7 +22268,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "giorni_allo_sblocco": 0,
-      "ultimo_rilevamento": "2026-12-05T20:36:02.114666"
+      "ultimo_rilevamento": "2026-12-06T02:24:01.909375"
     },
     "SUB-e09bfd42b9e1": {
       "id": "SUB-e09bfd42b9e1",
@@ -22300,7 +22300,7 @@
       "timestamp": "2026-12-03T19:08:51.460665",
       "storico_prezzi": [
         {
-          "data": "2026-12-05",
+          "data": "2026-12-06",
           "prezzo": "Su richiesta"
         }
       ],
@@ -22312,7 +22312,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "giorni_allo_sblocco": 0,
-      "ultimo_rilevamento": "2026-12-05T20:36:02.114765"
+      "ultimo_rilevamento": "2026-12-06T02:24:01.909470"
     },
     "SUB-68b44548cab9": {
       "id": "SUB-68b44548cab9",
@@ -22344,7 +22344,7 @@
       "timestamp": "2026-12-03T19:08:51.460810",
       "storico_prezzi": [
         {
-          "data": "2026-12-05",
+          "data": "2026-12-06",
           "prezzo": "Su richiesta"
         }
       ],
@@ -22356,7 +22356,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "giorni_allo_sblocco": 0,
-      "ultimo_rilevamento": "2026-12-05T20:36:02.114860"
+      "ultimo_rilevamento": "2026-12-06T02:24:01.909563"
     },
     "SUB-94d6b3ac0d20": {
       "id": "SUB-94d6b3ac0d20",
@@ -22388,7 +22388,7 @@
       "timestamp": "2026-12-03T19:08:51.460958",
       "storico_prezzi": [
         {
-          "data": "2026-12-05",
+          "data": "2026-12-06",
           "prezzo": "Su richiesta"
         }
       ],
@@ -22400,7 +22400,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "giorni_allo_sblocco": 0,
-      "ultimo_rilevamento": "2026-12-05T20:36:02.114945"
+      "ultimo_rilevamento": "2026-12-06T02:24:01.909646"
     },
     "SUB-67777d491b54": {
       "id": "SUB-67777d491b54",
@@ -22432,7 +22432,7 @@
       "timestamp": "2026-12-03T19:08:51.461096",
       "storico_prezzi": [
         {
-          "data": "2026-12-05",
+          "data": "2026-12-06",
           "prezzo": "Su richiesta"
         }
       ],
@@ -22444,7 +22444,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "giorni_allo_sblocco": 0,
-      "ultimo_rilevamento": "2026-12-05T20:36:02.115029"
+      "ultimo_rilevamento": "2026-12-06T02:24:01.909744"
     },
     "SUB-a7bf1e8aaf23": {
       "id": "SUB-a7bf1e8aaf23",
@@ -22476,7 +22476,7 @@
       "timestamp": "2026-12-03T19:08:51.461237",
       "storico_prezzi": [
         {
-          "data": "2026-12-05",
+          "data": "2026-12-06",
           "prezzo": "Su richiesta"
         }
       ],
@@ -22488,7 +22488,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "giorni_allo_sblocco": 0,
-      "ultimo_rilevamento": "2026-12-05T20:36:02.115108"
+      "ultimo_rilevamento": "2026-12-06T02:24:01.909825"
     },
     "SUB-ec550bfce371": {
       "id": "SUB-ec550bfce371",
@@ -22520,7 +22520,7 @@
       "timestamp": "2026-12-03T19:08:51.461434",
       "storico_prezzi": [
         {
-          "data": "2026-12-05",
+          "data": "2026-12-06",
           "prezzo": "Su richiesta"
         }
       ],
@@ -22532,7 +22532,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "giorni_allo_sblocco": 0,
-      "ultimo_rilevamento": "2026-12-05T20:36:02.115201"
+      "ultimo_rilevamento": "2026-12-06T02:24:01.909917"
     },
     "SUB-f7d6ead83a3a": {
       "id": "SUB-f7d6ead83a3a",
@@ -22564,7 +22564,7 @@
       "timestamp": "2026-12-03T19:08:51.461578",
       "storico_prezzi": [
         {
-          "data": "2026-12-05",
+          "data": "2026-12-06",
           "prezzo": "Su richiesta"
         }
       ],
@@ -22576,7 +22576,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "giorni_allo_sblocco": 0,
-      "ultimo_rilevamento": "2026-12-05T20:36:02.115289"
+      "ultimo_rilevamento": "2026-12-06T02:24:01.910005"
     },
     "SUB-4d32aa3b5c9a": {
       "id": "SUB-4d32aa3b5c9a",
@@ -22608,7 +22608,7 @@
       "timestamp": "2026-12-03T19:08:51.461716",
       "storico_prezzi": [
         {
-          "data": "2026-12-05",
+          "data": "2026-12-06",
           "prezzo": "Su richiesta"
         }
       ],
@@ -22620,7 +22620,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "giorni_allo_sblocco": 0,
-      "ultimo_rilevamento": "2026-12-05T20:36:02.115371"
+      "ultimo_rilevamento": "2026-12-06T02:24:01.910091"
     },
     "SUB-7723f2e0bcd6": {
       "id": "SUB-7723f2e0bcd6",
@@ -22652,7 +22652,7 @@
       "timestamp": "2026-12-03T19:08:51.461858",
       "storico_prezzi": [
         {
-          "data": "2026-12-05",
+          "data": "2026-12-06",
           "prezzo": "Su richiesta"
         }
       ],
@@ -22664,7 +22664,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "giorni_allo_sblocco": 0,
-      "ultimo_rilevamento": "2026-12-05T20:36:02.115475"
+      "ultimo_rilevamento": "2026-12-06T02:24:01.910177"
     },
     "SUB-44756b51cedf": {
       "id": "SUB-44756b51cedf",
@@ -22696,7 +22696,7 @@
       "timestamp": "2026-12-03T19:08:51.461989",
       "storico_prezzi": [
         {
-          "data": "2026-12-05",
+          "data": "2026-12-06",
           "prezzo": "Su richiesta"
         }
       ],
@@ -22708,7 +22708,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "giorni_allo_sblocco": 0,
-      "ultimo_rilevamento": "2026-12-05T20:36:02.115562"
+      "ultimo_rilevamento": "2026-12-06T02:24:01.910255"
     },
     "SUB-dcade6fa9088": {
       "id": "SUB-dcade6fa9088",
@@ -22740,7 +22740,7 @@
       "timestamp": "2026-12-03T19:09:15.008693",
       "storico_prezzi": [
         {
-          "data": "2026-12-05",
+          "data": "2026-12-06",
           "prezzo": "Su richiesta"
         }
       ],
@@ -22752,7 +22752,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "giorni_allo_sblocco": 0,
-      "ultimo_rilevamento": "2026-12-05T20:36:25.016697"
+      "ultimo_rilevamento": "2026-12-06T02:24:24.928787"
     },
     "SUB-e84a98b0ca73": {
       "id": "SUB-e84a98b0ca73",
@@ -22784,7 +22784,7 @@
       "timestamp": "2026-12-03T19:09:15.008862",
       "storico_prezzi": [
         {
-          "data": "2026-12-05",
+          "data": "2026-12-06",
           "prezzo": "Su richiesta"
         }
       ],
@@ -22796,7 +22796,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "giorni_allo_sblocco": 0,
-      "ultimo_rilevamento": "2026-12-05T20:36:25.016807"
+      "ultimo_rilevamento": "2026-12-06T02:24:24.928900"
     },
     "SUB-7f404c045039": {
       "id": "SUB-7f404c045039",
@@ -22828,7 +22828,7 @@
       "timestamp": "2026-12-03T19:09:15.009009",
       "storico_prezzi": [
         {
-          "data": "2026-12-05",
+          "data": "2026-12-06",
           "prezzo": "Su richiesta"
         }
       ],
@@ -22840,7 +22840,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "giorni_allo_sblocco": 0,
-      "ultimo_rilevamento": "2026-12-05T20:36:25.016896"
+      "ultimo_rilevamento": "2026-12-06T02:24:24.928989"
     },
     "SUB-7c9217042153": {
       "id": "SUB-7c9217042153",
@@ -22872,7 +22872,7 @@
       "timestamp": "2026-12-03T19:09:15.009332",
       "storico_prezzi": [
         {
-          "data": "2026-12-05",
+          "data": "2026-12-06",
           "prezzo": "200000 €"
         }
       ],
@@ -22884,7 +22884,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "giorni_allo_sblocco": 0,
-      "ultimo_rilevamento": "2026-12-05T20:36:25.017113"
+      "ultimo_rilevamento": "2026-12-06T02:24:24.929209"
     },
     "SUB-2d1c15a0c90b": {
       "id": "SUB-2d1c15a0c90b",
@@ -22916,7 +22916,7 @@
       "timestamp": "2026-12-03T19:09:15.009666",
       "storico_prezzi": [
         {
-          "data": "2026-12-05",
+          "data": "2026-12-06",
           "prezzo": "120000 €"
         }
       ],
@@ -22928,7 +22928,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "giorni_allo_sblocco": 0,
-      "ultimo_rilevamento": "2026-12-05T20:36:25.017312"
+      "ultimo_rilevamento": "2026-12-06T02:24:24.929410"
     },
     "SUB-a43547479801": {
       "id": "SUB-a43547479801",
@@ -22960,7 +22960,7 @@
       "timestamp": "2026-12-03T19:09:15.010080",
       "storico_prezzi": [
         {
-          "data": "2026-12-05",
+          "data": "2026-12-06",
           "prezzo": "85000 €"
         }
       ],
@@ -22972,7 +22972,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "giorni_allo_sblocco": 0,
-      "ultimo_rilevamento": "2026-12-05T20:36:25.017522"
+      "ultimo_rilevamento": "2026-12-06T02:24:24.929609"
     },
     "SUB-173f9e1c19da": {
       "id": "SUB-173f9e1c19da",
@@ -23004,7 +23004,7 @@
       "timestamp": "2026-12-03T19:09:15.010415",
       "storico_prezzi": [
         {
-          "data": "2026-12-05",
+          "data": "2026-12-06",
           "prezzo": "55000 €"
         }
       ],
@@ -23016,7 +23016,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "giorni_allo_sblocco": 0,
-      "ultimo_rilevamento": "2026-12-05T20:36:25.017722"
+      "ultimo_rilevamento": "2026-12-06T02:24:24.929821"
     },
     "SUB-e7cafa814065": {
       "id": "SUB-e7cafa814065",
@@ -23048,7 +23048,7 @@
       "timestamp": "2026-12-03T19:09:15.010707",
       "storico_prezzi": [
         {
-          "data": "2026-12-05",
+          "data": "2026-12-06",
           "prezzo": "80000 €"
         }
       ],
@@ -23060,7 +23060,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "giorni_allo_sblocco": 0,
-      "ultimo_rilevamento": "2026-12-05T20:36:25.017923"
+      "ultimo_rilevamento": "2026-12-06T02:24:24.930027"
     },
     "SUB-f18bea5a4c21": {
       "id": "SUB-f18bea5a4c21",
@@ -23092,7 +23092,7 @@
       "timestamp": "2026-12-03T19:09:15.010990",
       "storico_prezzi": [
         {
-          "data": "2026-12-05",
+          "data": "2026-12-06",
           "prezzo": "55000 €"
         }
       ],
@@ -23104,7 +23104,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "giorni_allo_sblocco": 0,
-      "ultimo_rilevamento": "2026-12-05T20:36:25.018120"
+      "ultimo_rilevamento": "2026-12-06T02:24:24.930226"
     },
     "SUB-6912974c6e04": {
       "id": "SUB-6912974c6e04",
@@ -23136,7 +23136,7 @@
       "timestamp": "2026-12-03T19:09:15.011301",
       "storico_prezzi": [
         {
-          "data": "2026-12-05",
+          "data": "2026-12-06",
           "prezzo": "85000 €"
         }
       ],
@@ -23148,7 +23148,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "giorni_allo_sblocco": 0,
-      "ultimo_rilevamento": "2026-12-05T20:36:25.018329"
+      "ultimo_rilevamento": "2026-12-06T02:24:24.930437"
     },
     "SUB-fa14d3696101": {
       "id": "SUB-fa14d3696101",
@@ -23180,7 +23180,7 @@
       "timestamp": "2026-12-03T19:09:15.011612",
       "storico_prezzi": [
         {
-          "data": "2026-12-05",
+          "data": "2026-12-06",
           "prezzo": "370000 €"
         }
       ],
@@ -23192,7 +23192,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "giorni_allo_sblocco": 0,
-      "ultimo_rilevamento": "2026-12-05T20:36:25.018558"
+      "ultimo_rilevamento": "2026-12-06T02:24:24.930661"
     },
     "SUB-2e963410ae30": {
       "id": "SUB-2e963410ae30",
@@ -23224,7 +23224,7 @@
       "timestamp": "2026-12-03T19:09:15.011904",
       "storico_prezzi": [
         {
-          "data": "2026-12-05",
+          "data": "2026-12-06",
           "prezzo": "84000 €"
         }
       ],
@@ -23236,7 +23236,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "giorni_allo_sblocco": 0,
-      "ultimo_rilevamento": "2026-12-05T20:36:25.018760"
+      "ultimo_rilevamento": "2026-12-06T02:24:24.930877"
     },
     "SUB-ea3f18832d7b": {
       "id": "SUB-ea3f18832d7b",
@@ -23268,7 +23268,7 @@
       "timestamp": "2026-12-03T19:09:15.012171",
       "storico_prezzi": [
         {
-          "data": "2026-12-05",
+          "data": "2026-12-06",
           "prezzo": "89000 €"
         }
       ],
@@ -23280,7 +23280,7 @@
       "motivo_sospetto": "Formula da agenzia/asta nel testo ('proponiamo in vendita')",
       "contattato_30gg": false,
       "giorni_allo_sblocco": 0,
-      "ultimo_rilevamento": "2026-12-05T20:36:25.019328"
+      "ultimo_rilevamento": "2026-12-06T02:24:24.931455"
     },
     "SUB-226d5a7bf56e": {
       "id": "SUB-226d5a7bf56e",
@@ -23312,7 +23312,7 @@
       "timestamp": "2026-12-03T19:09:15.012497",
       "storico_prezzi": [
         {
-          "data": "2026-12-05",
+          "data": "2026-12-06",
           "prezzo": "35000 €"
         }
       ],
@@ -23324,7 +23324,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "giorni_allo_sblocco": 0,
-      "ultimo_rilevamento": "2026-12-05T20:36:25.018955"
+      "ultimo_rilevamento": "2026-12-06T02:24:24.931079"
     },
     "SUB-b2859c100d9d": {
       "id": "SUB-b2859c100d9d",
@@ -23356,7 +23356,7 @@
       "timestamp": "2026-12-03T19:09:15.012779",
       "storico_prezzi": [
         {
-          "data": "2026-12-05",
+          "data": "2026-12-06",
           "prezzo": "40000 €"
         }
       ],
@@ -23368,7 +23368,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "giorni_allo_sblocco": 0,
-      "ultimo_rilevamento": "2026-12-05T20:36:25.019146"
+      "ultimo_rilevamento": "2026-12-06T02:24:24.931271"
     },
     "SUB-7c011a36b472": {
       "id": "SUB-7c011a36b472",
@@ -23400,7 +23400,7 @@
       "timestamp": "2026-12-03T19:09:15.014202",
       "storico_prezzi": [
         {
-          "data": "2026-12-05",
+          "data": "2026-12-06",
           "prezzo": "190000 €"
         }
       ],
@@ -23412,7 +23412,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "giorni_allo_sblocco": 0,
-      "ultimo_rilevamento": "2026-12-05T20:36:25.020339"
+      "ultimo_rilevamento": "2026-12-06T02:24:24.932450"
     },
     "SUB-d9af9fd63da6": {
       "id": "SUB-d9af9fd63da6",
@@ -23444,7 +23444,7 @@
       "timestamp": "2026-12-03T19:09:15.014390",
       "storico_prezzi": [
         {
-          "data": "2026-12-05",
+          "data": "2026-12-06",
           "prezzo": "75000 €"
         }
       ],
@@ -23456,7 +23456,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "giorni_allo_sblocco": 0,
-      "ultimo_rilevamento": "2026-12-05T20:36:25.020437"
+      "ultimo_rilevamento": "2026-12-06T02:24:24.932555"
     },
     "SUB-3abd40dea4d9": {
       "id": "SUB-3abd40dea4d9",
@@ -23488,7 +23488,7 @@
       "timestamp": "2026-12-03T19:09:15.014567",
       "storico_prezzi": [
         {
-          "data": "2026-12-05",
+          "data": "2026-12-06",
           "prezzo": "19000 €"
         }
       ],
@@ -23500,7 +23500,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "giorni_allo_sblocco": 0,
-      "ultimo_rilevamento": "2026-12-05T20:36:25.020569"
+      "ultimo_rilevamento": "2026-12-06T02:24:24.932659"
     },
     "SUB-a5195fd57c5f": {
       "id": "SUB-a5195fd57c5f",
@@ -23532,7 +23532,7 @@
       "timestamp": "2026-12-03T19:09:15.014737",
       "storico_prezzi": [
         {
-          "data": "2026-12-05",
+          "data": "2026-12-06",
           "prezzo": "85000 €"
         }
       ],
@@ -23544,7 +23544,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "giorni_allo_sblocco": 0,
-      "ultimo_rilevamento": "2026-12-05T20:36:25.020667"
+      "ultimo_rilevamento": "2026-12-06T02:24:24.932767"
     },
     "SUB-8bfaedbab92b": {
       "id": "SUB-8bfaedbab92b",
@@ -23576,7 +23576,7 @@
       "timestamp": "2026-12-03T19:09:15.014898",
       "storico_prezzi": [
         {
-          "data": "2026-12-05",
+          "data": "2026-12-06",
           "prezzo": "270000 €"
         }
       ],
@@ -23588,7 +23588,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "giorni_allo_sblocco": 0,
-      "ultimo_rilevamento": "2026-12-05T20:36:25.020761"
+      "ultimo_rilevamento": "2026-12-06T02:24:24.932864"
     },
     "SUB-094c44956b33": {
       "id": "SUB-094c44956b33",
@@ -23620,7 +23620,7 @@
       "timestamp": "2026-12-03T19:09:15.015059",
       "storico_prezzi": [
         {
-          "data": "2026-12-05",
+          "data": "2026-12-06",
           "prezzo": "69000 €"
         }
       ],
@@ -23632,7 +23632,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "giorni_allo_sblocco": 0,
-      "ultimo_rilevamento": "2026-12-05T20:36:25.020853"
+      "ultimo_rilevamento": "2026-12-06T02:24:24.932956"
     },
     "SUB-ebba1da3d2a7": {
       "id": "SUB-ebba1da3d2a7",
@@ -23664,7 +23664,7 @@
       "timestamp": "2026-12-03T19:09:15.015218",
       "storico_prezzi": [
         {
-          "data": "2026-12-05",
+          "data": "2026-12-06",
           "prezzo": "58000 €"
         }
       ],
@@ -23676,7 +23676,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "giorni_allo_sblocco": 0,
-      "ultimo_rilevamento": "2026-12-05T20:36:25.020943"
+      "ultimo_rilevamento": "2026-12-06T02:24:24.933047"
     },
     "SUB-a74b280d5df4": {
       "id": "SUB-a74b280d5df4",
@@ -23708,7 +23708,7 @@
       "timestamp": "2026-12-03T19:09:15.015408",
       "storico_prezzi": [
         {
-          "data": "2026-12-05",
+          "data": "2026-12-06",
           "prezzo": "130000 €"
         }
       ],
@@ -23720,7 +23720,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "giorni_allo_sblocco": 0,
-      "ultimo_rilevamento": "2026-12-05T20:36:25.021039"
+      "ultimo_rilevamento": "2026-12-06T02:24:24.933143"
     },
     "SUB-48c5ea703a0b": {
       "id": "SUB-48c5ea703a0b",
@@ -24544,7 +24544,7 @@
       "timestamp": "2026-12-04T19:46:29.619370",
       "storico_prezzi": [
         {
-          "data": "2026-12-05",
+          "data": "2026-12-06",
           "prezzo": "90000 €"
         }
       ],
@@ -24556,7 +24556,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "giorni_allo_sblocco": 0,
-      "ultimo_rilevamento": "2026-12-05T20:36:25.020235"
+      "ultimo_rilevamento": "2026-12-06T02:24:24.932344"
     },
     "SUB-670809060": {
       "id": "SUB-670809060",
@@ -25207,7 +25207,7 @@
       "latitudine": "",
       "longitudine": "",
       "descrizione": "Santa Margherita di Belice — Immobiliare Giancani",
-      "timestamp": "2026-12-06T02:24:01.906806",
+      "timestamp": "2026-12-06T12:02:48.782807",
       "storico_prezzi": [
         {
           "data": "2026-12-06",
@@ -25250,7 +25250,7 @@
       "latitudine": "",
       "longitudine": "",
       "descrizione": "Appartamento da Privato a Campobello di Licata, Via Federico Fellini 10 Appartamento a 1^ piano in una villetta di 5 apparta Vendita di appartamento al primo piano in una villetta composta da 5 appartamenti. La proprietà disp ... 5+ locali 160 metri quadri — Immobiliare Giancani",
-      "timestamp": "2026-12-06T02:24:01.907207",
+      "timestamp": "2026-12-06T12:02:48.783305",
       "storico_prezzi": [
         {
           "data": "2026-12-06",
@@ -25293,7 +25293,7 @@
       "latitudine": "",
       "longitudine": "",
       "descrizione": "Appartamento da Privato a Casteltermini, Via Onorevole Luigi Giglia 2 Vendesi luminoso appartamento Vendesi a Casteltermini luminoso appartamento situato al terzo piano di una palazzina di 4 piani con ... 5 locali 120 metri quadri 2 bagni Arredato • Ascensore • Terzo piano • Giardino • Balcone • Box — Immobiliare Giancani",
-      "timestamp": "2026-12-06T02:24:01.907461",
+      "timestamp": "2026-12-06T12:02:48.783517",
       "storico_prezzi": [
         {
           "data": "2026-12-06",
@@ -25336,7 +25336,7 @@
       "latitudine": "",
       "longitudine": "",
       "descrizione": "Altro da Privato a Licata, Via Gaetano de pasquali 46 Immobile in zona centrale attualmente adibito a casa vacanza Immobile situato in zona centrale, disposto su piano terra e quattro piani, attualmente utilizzato c ... 4 locali 45 metri quadri — Immobiliare Giancani",
-      "timestamp": "2026-12-06T02:24:01.907656",
+      "timestamp": "2026-12-06T12:02:48.783696",
       "storico_prezzi": [
         {
           "data": "2026-12-06",
@@ -25379,7 +25379,7 @@
       "latitudine": "",
       "longitudine": "",
       "descrizione": "Appartamento da Privato a Porto Empedocle, Via Marullo 8 Appartamento con vista porto, torre Carlo v° e spiaggi Vendo appartamento con vista sul porto, sulla Torre Carlo V e sulla spiaggia. L'appartamento è dota ... 5+ locali 105 metri quadri — Immobiliare Giancani",
-      "timestamp": "2026-12-06T02:24:01.907884",
+      "timestamp": "2026-12-06T12:02:48.783891",
       "storico_prezzi": [
         {
           "data": "2026-12-06",
@@ -25422,7 +25422,7 @@
       "latitudine": "",
       "longitudine": "",
       "descrizione": "Casa indipendente da Privato a Caltabellotta, Via la Sala 7 Casa singola su tre livelli Casa singola su tre livelli; composta piano terra garage; primo piano soggiorno, cucina finestrata a ... 5+ locali 260 metri quadri — Immobiliare Giancani",
-      "timestamp": "2026-12-06T02:24:01.908108",
+      "timestamp": "2026-12-06T12:02:48.784112",
       "storico_prezzi": [
         {
           "data": "2026-12-06",
@@ -25465,7 +25465,7 @@
       "latitudine": "",
       "longitudine": "",
       "descrizione": "Appartamento da Privato a Agrigento, Via San Vito 2 Centralissimo su piazza Vittorio Emanuele Vendo appartamento in palazzo signorile centralissimo, in parte da ristrutturare, ben tenuto, uso ab ... 5 locali 157 metri quadri — Immobiliare Giancani",
-      "timestamp": "2026-12-06T02:24:01.908276",
+      "timestamp": "2026-12-06T12:02:48.784286",
       "storico_prezzi": [
         {
           "data": "2026-12-06",
@@ -25508,7 +25508,7 @@
       "latitudine": "",
       "longitudine": "",
       "descrizione": "Trilocale da Privato a Porto Empedocle, Via Lipari 38 Appartamento Appartamento luminoso al terzo piano. Ampio salone con tre aperture, cucina, due camere da letto, un ... 3 locali 120 metri quadri 1 bagno Ristrutturato • Climatizzazione • Ascensore • Terzo piano • Balcone • Box — Immobiliare Giancani",
-      "timestamp": "2026-12-06T02:24:01.908491",
+      "timestamp": "2026-12-06T12:02:48.784480",
       "storico_prezzi": [
         {
           "data": "2026-12-06",
@@ -25551,7 +25551,7 @@
       "latitudine": "",
       "longitudine": "",
       "descrizione": "Monolocale da Privato a Agrigento, Frazione Contrada Fontanelle, Via Alessio di Giovanni 26 Vendo appartamento compreso di magazzino zona fontanelle Agr Vendo appartamento condominiale al primo piano, con giardino, ascensore e garage con posto auto. L’i ... 1 locale 100 metri quadri — Immobiliare Giancani",
-      "timestamp": "2026-12-06T02:24:01.908699",
+      "timestamp": "2026-12-06T12:02:48.784672",
       "storico_prezzi": [
         {
           "data": "2026-12-06",
@@ -25594,7 +25594,7 @@
       "latitudine": "",
       "longitudine": "",
       "descrizione": "Appartamento da Privato a Agrigento, Via Imera 135 Ampio appartamento luminoso e panoramico In vendita appartamento di 135 metri quadri composto da 5 locali. L’immobile si trova al quarto piano ed è co ... 5 locali 135 metri quadri 1 bagno Arredato • Quarto piano • Balcone • Box — Immobiliare Giancani",
-      "timestamp": "2026-12-06T02:24:01.908925",
+      "timestamp": "2026-12-06T12:02:48.784858",
       "storico_prezzi": [
         {
           "data": "2026-12-06",
@@ -25637,7 +25637,7 @@
       "latitudine": "",
       "longitudine": "",
       "descrizione": "Casa indipendente da Privato a Licata, Via Sante Buoni 12 Immobile su tre livelli più un piano terra di circa 15 metri quadri da Immobile su tre livelli, più un piano terra di circa 15 metri quadri. L’immobile è formato da tre piani di ci ... 5 locali 150 metri quadri — Immobiliare Giancani",
-      "timestamp": "2026-12-06T02:24:01.909125",
+      "timestamp": "2026-12-06T12:02:48.785045",
       "storico_prezzi": [
         {
           "data": "2026-12-06",
@@ -25680,7 +25680,7 @@
       "latitudine": "",
       "longitudine": "",
       "descrizione": "Appartamenti in vendita da privato provincia di Agrigento — Immobiliare Giancani",
-      "timestamp": "2026-12-06T02:24:01.909375",
+      "timestamp": "2026-12-06T12:02:48.785334",
       "storico_prezzi": [
         {
           "data": "2026-12-06",
@@ -25723,7 +25723,7 @@
       "latitudine": "",
       "longitudine": "",
       "descrizione": "Ville singole e a schiera in vendita senza provvigioni provincia di Agrigento — Immobiliare Giancani",
-      "timestamp": "2026-12-06T02:24:01.909470",
+      "timestamp": "2026-12-06T12:02:48.785433",
       "storico_prezzi": [
         {
           "data": "2026-12-06",
@@ -25766,7 +25766,7 @@
       "latitudine": "",
       "longitudine": "",
       "descrizione": "Case indipendenti in vendita senza commissioni provincia di Agrigento — Immobiliare Giancani",
-      "timestamp": "2026-12-06T02:24:01.909563",
+      "timestamp": "2026-12-06T12:02:48.785519",
       "storico_prezzi": [
         {
           "data": "2026-12-06",
@@ -25809,7 +25809,7 @@
       "latitudine": "",
       "longitudine": "",
       "descrizione": "Rustici e Casali in vendita da privati provincia di Agrigento — Immobiliare Giancani",
-      "timestamp": "2026-12-06T02:24:01.909646",
+      "timestamp": "2026-12-06T12:02:48.785605",
       "storico_prezzi": [
         {
           "data": "2026-12-06",
@@ -25852,7 +25852,7 @@
       "latitudine": "",
       "longitudine": "",
       "descrizione": "Nuove costruzioni in vendita senza agenzia provincia di Agrigento — Immobiliare Giancani",
-      "timestamp": "2026-12-06T02:24:01.909744",
+      "timestamp": "2026-12-06T12:02:48.785692",
       "storico_prezzi": [
         {
           "data": "2026-12-06",
@@ -25895,7 +25895,7 @@
       "latitudine": "",
       "longitudine": "",
       "descrizione": "Terreni in vendita senza agenzia provincia di Agrigento — Immobiliare Giancani",
-      "timestamp": "2026-12-06T02:24:01.909825",
+      "timestamp": "2026-12-06T12:02:48.785777",
       "storico_prezzi": [
         {
           "data": "2026-12-06",
@@ -25938,7 +25938,7 @@
       "latitudine": "",
       "longitudine": "",
       "descrizione": "Immobili e attività commerciali in vendita senza agenzia provincia di Agrigento — Immobiliare Giancani",
-      "timestamp": "2026-12-06T02:24:01.909917",
+      "timestamp": "2026-12-06T12:02:48.785873",
       "storico_prezzi": [
         {
           "data": "2026-12-06",
@@ -25981,7 +25981,7 @@
       "latitudine": "",
       "longitudine": "",
       "descrizione": "Box e Posti auto in vendita da privati provincia di Agrigento — Immobiliare Giancani",
-      "timestamp": "2026-12-06T02:24:01.910005",
+      "timestamp": "2026-12-06T12:02:48.785963",
       "storico_prezzi": [
         {
           "data": "2026-12-06",
@@ -26024,7 +26024,7 @@
       "latitudine": "",
       "longitudine": "",
       "descrizione": "Palazzi e Stabili in vendita da privati provincia di Agrigento — Immobiliare Giancani",
-      "timestamp": "2026-12-06T02:24:01.910091",
+      "timestamp": "2026-12-06T12:02:48.786049",
       "storico_prezzi": [
         {
           "data": "2026-12-06",
@@ -26067,7 +26067,7 @@
       "latitudine": "",
       "longitudine": "",
       "descrizione": "Immobili residenziali in vendita senza commissioni provincia di Agrigento — Immobiliare Giancani",
-      "timestamp": "2026-12-06T02:24:01.910177",
+      "timestamp": "2026-12-06T12:02:48.786153",
       "storico_prezzi": [
         {
           "data": "2026-12-06",
@@ -26110,7 +26110,7 @@
       "latitudine": "",
       "longitudine": "",
       "descrizione": "Immobili in affitto da privato provincia di Agrigento — Immobiliare Giancani",
-      "timestamp": "2026-12-06T02:24:01.910255",
+      "timestamp": "2026-12-06T12:02:48.786240",
       "storico_prezzi": [
         {
           "data": "2026-12-06",
@@ -26153,7 +26153,7 @@
       "latitudine": "",
       "longitudine": "",
       "descrizione": "Cerca Casa case e immobili in vendita Agrigento e provincia Agrigento — Immobiliare Giancani",
-      "timestamp": "2026-12-06T02:24:24.928787",
+      "timestamp": "2026-12-06T12:03:11.534302",
       "storico_prezzi": [
         {
           "data": "2026-12-06",
@@ -26196,7 +26196,7 @@
       "latitudine": "",
       "longitudine": "",
       "descrizione": "Cerca Casa case e immobili in vendita Agrigento e provincia Agrigento — Immobiliare Giancani",
-      "timestamp": "2026-12-06T02:24:24.928900",
+      "timestamp": "2026-12-06T12:03:11.534406",
       "storico_prezzi": [
         {
           "data": "2026-12-06",
@@ -26239,7 +26239,7 @@
       "latitudine": "",
       "longitudine": "",
       "descrizione": "Cerca Casa case e immobili in vendita Agrigento e provincia Agrigento — Immobiliare Giancani",
-      "timestamp": "2026-12-06T02:24:24.928989",
+      "timestamp": "2026-12-06T12:03:11.534496",
       "storico_prezzi": [
         {
           "data": "2026-12-06",
@@ -26282,7 +26282,7 @@
       "latitudine": "",
       "longitudine": "",
       "descrizione": "€ 200.000 Villa a Agrigento fontanelle in viale sicilia Agrigento, zona fontanelle vendita Villetta a schiera 190 metri quadri 3 bagni piano terra G Fontanelle Villa a schiera su 3 elevazioni suddivisa in zona giorno, zona notte e magazzino, di complessivi metri quadri190 circa, con spazio esterno ammattonato di esclusiva pertinenza, giardino e aiuole,... Sponsorizza — Immobiliare Giancani",
-      "timestamp": "2026-12-06T02:24:24.929209",
+      "timestamp": "2026-12-06T12:03:11.534695",
       "storico_prezzi": [
         {
           "data": "2026-12-06",
@@ -26325,7 +26325,7 @@
       "latitudine": "",
       "longitudine": "",
       "descrizione": "€ 120.000 Appartamento a Agrigento monserrato in via isola d'elba Agrigento, zona monserrato vendita 4 Locali 110 metri quadri 2 bagni 4° piano G Monserrato quadrivani in ottime condizioni in buon contesto condominiale, con ampia cucina-soggiorno, bagno e doppio servizio/lavanderia, termoautonomo, soleggiato (esposizione Est ed Ovest) e molto... Sponsorizza — Immobiliare Giancani",
-      "timestamp": "2026-12-06T02:24:24.929410",
+      "timestamp": "2026-12-06T12:03:11.534873",
       "storico_prezzi": [
         {
           "data": "2026-12-06",
@@ -26368,7 +26368,7 @@
       "latitudine": "",
       "longitudine": "",
       "descrizione": "€ 85.000 Appartamento a Agrigento san leone in via ferdinando magellano Agrigento, zona san leone vendita 3 Locali 75 metri quadri 1 bagno 2° piano G San Leone, viale delle Dune, a due passi dalle spiagge, VENDESI appartamento completamente arredato composto da due camere da letto, cucina-soggiorno e bagno, infissi vetro-camera, porta blindata,... Sponsorizza — Immobiliare Giancani",
-      "timestamp": "2026-12-06T02:24:24.929609",
+      "timestamp": "2026-12-06T12:03:11.535048",
       "storico_prezzi": [
         {
           "data": "2026-12-06",
@@ -26411,7 +26411,7 @@
       "latitudine": "",
       "longitudine": "",
       "descrizione": "€ 55.000 Vendita Appartamento a Agrigento villaseta in via ludovico ariosto Agrigento, zona villaseta vendita 3 Locali 105 metri quadri 1 bagno 2° piano G Villaseta appartamento ristrutturato vista mare, composto da due camere da letto, salotto, ampia cucina, bagno e ripostiglio, termoautonomo, infissi vetro camera, porta blindata, pronto ad essere... Sponsorizza — Immobiliare Giancani",
-      "timestamp": "2026-12-06T02:24:24.929821",
+      "timestamp": "2026-12-06T12:03:11.535233",
       "storico_prezzi": [
         {
           "data": "2026-12-06",
@@ -26454,7 +26454,7 @@
       "latitudine": "",
       "longitudine": "",
       "descrizione": "€ 80.000 Appartamento a Agrigento centro città in via francesco crispi Agrigento, zona centro città vendita 4 Locali 107 metri quadri 2 bagni 1° piano G Via F. Crispi appartamento in ottime condizioni (ristrutturato nel 2024), già locato ad € 500 (ottimo come investimento), composto da tre camere da letto, due bagni ristrutturati, cucina e salotto,... Sponsorizza — Immobiliare Giancani",
-      "timestamp": "2026-12-06T02:24:24.930027",
+      "timestamp": "2026-12-06T12:03:11.535409",
       "storico_prezzi": [
         {
           "data": "2026-12-06",
@@ -26497,7 +26497,7 @@
       "latitudine": "",
       "longitudine": "",
       "descrizione": "€ 55.000 Vendita Appartamento a Agrigento centro città in via callicratide Agrigento, zona centro città vendita Bilocale 50 metri quadri 2 bagni piano rialzato G Via Callicratide, a due passi dalla Stazione Ferroviaria, piccolo appartamento totalmente ristrutturato di recente, già adibito a B&B, composto da due camere con bagno interno, con piccolo terrazzino... Sponsorizza — Immobiliare Giancani",
-      "timestamp": "2026-12-06T02:24:24.930226",
+      "timestamp": "2026-12-06T12:03:11.535584",
       "storico_prezzi": [
         {
           "data": "2026-12-06",
@@ -26540,7 +26540,7 @@
       "latitudine": "",
       "longitudine": "",
       "descrizione": "€ 85.000 Appartamento a Agrigento in via mazzini Agrigento, zona quadrivio spinasanta vendita 4 Locali 133 metri quadri 2 bagni 3° piano F Via Mazzini (vicino Tribunale) ampio e luminoso appartamento composto da ingresso-salone, cucinino e soggiorno-pranzo lato Sud, tre camere da letto, bagno principale e doppio servizio, ripostiglio,... Inserito il 25 nov 2026 in Case e Immobili in vendita ad Agrigento Sponsorizza — Immobiliare Giancani",
-      "timestamp": "2026-12-06T02:24:24.930437",
+      "timestamp": "2026-12-06T12:03:11.535762",
       "storico_prezzi": [
         {
           "data": "2026-12-06",
@@ -26583,7 +26583,7 @@
       "latitudine": "",
       "longitudine": "",
       "descrizione": "€ 370.000 Villa a Agrigento villaggio mosè in via dei fiumi Agrigento, zona villaggio mosè vendita 5 Locali 300 metri quadri 3 bagni piano rialzato G Villaggio Mosè ampia Villa di metri quadri300 complessivi su tre elevazioni, 6 camere da letto, salone doppio, tre bagni, due cucine, terrazze arieggiate e soleggiate (possibilità di creare due unità... Inserito il 08 set 2026 in Case e Immobili in vendita ad Agrigento Sponsorizza — Immobiliare Giancani",
-      "timestamp": "2026-12-06T02:24:24.930661",
+      "timestamp": "2026-12-06T12:03:11.535944",
       "storico_prezzi": [
         {
           "data": "2026-12-06",
@@ -26626,7 +26626,7 @@
       "latitudine": "",
       "longitudine": "",
       "descrizione": "€ 84.000 € 85.000 Appartamento a Agrigento in via giuseppe garibaldi 135 Agrigento vendita 4 Locali 150 metri quadri 1 bagno 3° piano G Appartamento in vendita nel centro storico di Agrigento con vista mare panoramica e ascensore Se stai cercando un appartamento in vendita ad Agrigento centro storico che coniughi ampie metrature, una... Sponsorizza — Immobiliare Giancani",
-      "timestamp": "2026-12-06T02:24:24.930877",
+      "timestamp": "2026-12-06T12:03:11.536134",
       "storico_prezzi": [
         {
           "data": "2026-12-06",
@@ -26669,7 +26669,7 @@
       "latitudine": "",
       "longitudine": "",
       "descrizione": "€ 35.000 € 39.000 Appartamento a Agrigento campo sportivo in via san leonardo Agrigento, zona campo sportivo vendita 3 Locali 80 metri quadri 1 bagno 2° piano G Zona Campo Sportivo appartamento ristrutturato ed arredato composto da tre vani, cucina, bagno e ripostiglio, luminoso e soleggiato, a due passi da numerose attività commerciali (negozi, chiesa,... Sponsorizza — Immobiliare Giancani",
-      "timestamp": "2026-12-06T02:24:24.931079",
+      "timestamp": "2026-12-06T12:03:11.536302",
       "storico_prezzi": [
         {
           "data": "2026-12-06",
@@ -26712,7 +26712,7 @@
       "latitudine": "",
       "longitudine": "",
       "descrizione": "€ 40.000 Appartamento a Agrigento centro città in via callicratide Agrigento, zona centro città vendita 3 Locali 70 metri quadri 1 bagno 2° piano G Via Callicratide/via Dinoloco piccolo appartamento ristrutturato composto da cucina abitabile, salotto, camera matrimoniale, cameretta, bagno con doccia, infissi vetro camera, controsoffitto, porta... Sponsorizza — Immobiliare Giancani",
-      "timestamp": "2026-12-06T02:24:24.931271",
+      "timestamp": "2026-12-06T12:03:11.536461",
       "storico_prezzi": [
         {
           "data": "2026-12-06",
@@ -26755,7 +26755,7 @@
       "latitudine": "",
       "longitudine": "",
       "descrizione": "€ 89.000 € 98.000 Appartamento a Agrigento in via xxv aprile 158 Agrigento vendita 7 Locali 156 metri quadri 2 bagni 2° piano D Appartamento panoramico in vendita nel cuore di Agrigento Ampia metratura e grande potenziale di investimento Nel pieno centro di Agrigento proponiamo in vendita un ampio e luminoso appartamento... Sponsorizza — Immobiliare Giancani",
-      "timestamp": "2026-12-06T02:24:24.931455",
+      "timestamp": "2026-12-06T12:03:11.536619",
       "storico_prezzi": [
         {
           "data": "2026-12-06",
@@ -26798,7 +26798,7 @@
       "latitudine": "",
       "longitudine": "",
       "descrizione": "€ 90.000 Appartamento in vendita Agrigento, Monserrato 4 locali 115 metri quadri 2 bagni G — Immobiliare Giancani",
-      "timestamp": "2026-12-06T02:24:24.932344",
+      "timestamp": "2026-12-06T12:03:11.537475",
       "storico_prezzi": [
         {
           "data": "2026-12-06",
@@ -26841,7 +26841,7 @@
       "latitudine": "",
       "longitudine": "",
       "descrizione": "€ 190.000 Appartamento in vendita Agrigento 5 locali o più 146 metri quadri 2 bagni E — Immobiliare Giancani",
-      "timestamp": "2026-12-06T02:24:24.932450",
+      "timestamp": "2026-12-06T12:03:11.537576",
       "storico_prezzi": [
         {
           "data": "2026-12-06",
@@ -26884,7 +26884,7 @@
       "latitudine": "",
       "longitudine": "",
       "descrizione": "€ 75.000 Appartamento in vendita Agrigento 5 locali o più 132 metri quadri 2 bagni G — Immobiliare Giancani",
-      "timestamp": "2026-12-06T02:24:24.932555",
+      "timestamp": "2026-12-06T12:03:11.537679",
       "storico_prezzi": [
         {
           "data": "2026-12-06",
@@ -26927,7 +26927,7 @@
       "latitudine": "",
       "longitudine": "",
       "descrizione": "€ 19.000 Appartamento in vendita Agrigento 3 locali 75 metri quadri 1 bagno G — Immobiliare Giancani",
-      "timestamp": "2026-12-06T02:24:24.932659",
+      "timestamp": "2026-12-06T12:03:11.537782",
       "storico_prezzi": [
         {
           "data": "2026-12-06",
@@ -26970,7 +26970,7 @@
       "latitudine": "",
       "longitudine": "",
       "descrizione": "€ 85.000 Appartamento in vendita Agrigento 5 locali o più 132 metri quadri 2 bagni F — Immobiliare Giancani",
-      "timestamp": "2026-12-06T02:24:24.932767",
+      "timestamp": "2026-12-06T12:03:11.537878",
       "storico_prezzi": [
         {
           "data": "2026-12-06",
@@ -27013,7 +27013,7 @@
       "latitudine": "",
       "longitudine": "",
       "descrizione": "€ 270.000 Villa in vendita Agrigento 5 locali o più 120 metri quadri 1 bagno G — Immobiliare Giancani",
-      "timestamp": "2026-12-06T02:24:24.932864",
+      "timestamp": "2026-12-06T12:03:11.537973",
       "storico_prezzi": [
         {
           "data": "2026-12-06",
@@ -27056,7 +27056,7 @@
       "latitudine": "",
       "longitudine": "",
       "descrizione": "€ 69.000 Appartamento in vendita Agrigento 3 locali 115 metri quadri 2 bagni G — Immobiliare Giancani",
-      "timestamp": "2026-12-06T02:24:24.932956",
+      "timestamp": "2026-12-06T12:03:11.538065",
       "storico_prezzi": [
         {
           "data": "2026-12-06",
@@ -27099,7 +27099,7 @@
       "latitudine": "",
       "longitudine": "",
       "descrizione": "€ 58.000 Appartamento in vendita Agrigento 3 locali 56 metri quadri 1 bagno G — Immobiliare Giancani",
-      "timestamp": "2026-12-06T02:24:24.933047",
+      "timestamp": "2026-12-06T12:03:11.538174",
       "storico_prezzi": [
         {
           "data": "2026-12-06",
@@ -27142,7 +27142,7 @@
       "latitudine": "",
       "longitudine": "",
       "descrizione": "€ 130.000 Appartamento in vendita Agrigento, San leone 3 locali 68 metri quadri 2 bagni G — Immobiliare Giancani",
-      "timestamp": "2026-12-06T02:24:24.933143",
+      "timestamp": "2026-12-06T12:03:11.538271",
       "storico_prezzi": [
         {
           "data": "2026-12-06",
@@ -27159,6 +27159,6 @@
       "giorni_allo_sblocco": 0
     }
   },
-  "ultimo_aggiornamento": "2026-12-06 02:25:23",
+  "ultimo_aggiornamento": "2026-12-06 12:04:09",
   "memoria_invii_30gg": {}
 }
