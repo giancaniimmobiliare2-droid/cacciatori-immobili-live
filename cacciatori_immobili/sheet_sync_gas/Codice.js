@@ -162,10 +162,84 @@ function _jsonOut(obj) {
   return ContentService.createTextOutput(JSON.stringify(obj)).setMimeType(ContentService.MimeType.JSON);
 }
 
+function leggiCacciatoriDaSheet() {
+  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  const immobili = {};
+  const tabs = [
+    { name: 'PRIVATI', cat: 'privato' },
+    { name: 'AGENZIE', cat: 'agenzia' },
+    { name: 'SOSPETTI_AGENZIE', cat: 'sospetto_agenzia' }
+  ];
+  tabs.forEach((t) => {
+    const sh = ss.getSheetByName(t.name);
+    if (!sh || sh.getLastRow() < 2) return;
+    const vals = sh.getRange(2, 1, sh.getLastRow() - 1, Math.min(17, sh.getLastColumn())).getValues();
+    vals.forEach((row) => {
+      const id = String(row[0] || '').trim();
+      if (!id) return;
+      const cat = String(row[1] || t.cat).toLowerCase();
+      immobili[id] = {
+        id,
+        categoria_classificazione: cat,
+        is_privato: cat === 'privato',
+        is_sospetto_agenzia: cat === 'sospetto_agenzia',
+        comune: String(row[2] || ''),
+        titolo: String(row[3] || ''),
+        prezzo: String(row[4] || ''),
+        descrizione: String(row[5] || ''),
+        telefono: String(row[6] || ''),
+        email_contatto: String(row[7] || ''),
+        superficie: String(row[8] || ''),
+        tipologia: String(row[9] || ''),
+        via_zona: String(row[10] || ''),
+        nome_privato: cat === 'agenzia' ? '' : String(row[11] || 'Proprietario Privato'),
+        nome_agenzia: cat === 'agenzia' ? String(row[11] || 'Agenzia') : 'Privato',
+        fonte: String(row[12] || 'Google Sheet'),
+        url: String(row[13] || ''),
+        foto_url: String(row[14] || ''),
+        ultimo_rilevamento: String(row[15] || ''),
+        motivo_sospetto: cat === 'sospetto_agenzia' ? String(row[16] || '') : ''
+      };
+    });
+  });
+
+  const memObj = {};
+  const shMem = ss.getSheetByName('MEMORIA_30GG');
+  if (shMem && shMem.getLastRow() >= 2) {
+    const mVals = shMem.getRange(2, 1, shMem.getLastRow() - 1, Math.min(8, shMem.getLastColumn())).getValues();
+    mVals.forEach((r) => {
+      const key = String(r[0] || '').trim();
+      if (!key) return;
+      memObj[key] = {
+        id: String(r[1] || ''),
+        canale: String(r[2] || ''),
+        telefono: String(r[3] || ''),
+        email_contatto: String(r[4] || ''),
+        nota: String(r[5] || ''),
+        data_invio: String(r[6] || ''),
+        comune: String(r[7] || '')
+      };
+    });
+  }
+
+  return {
+    ok: true,
+    fonte: 'google_sheet',
+    sheetId: ss.getId(),
+    sheetUrl: ss.getUrl(),
+    ultimo_aggiornamento: Utilities.formatDate(new Date(), 'Europe/Rome', 'yyyy-MM-dd HH:mm:ss'),
+    immobili,
+    memoria_invii_30gg: memObj
+  };
+}
+
 function doGet(e) {
   try {
     const p = (e && e.parameter) || {};
     const action = String(p.action || 'status').toLowerCase();
+    if (action === 'get_cacciatori_da_sheet' || action === 'get_cacciatori' || action === 'read') {
+      return _jsonOut(leggiCacciatoriDaSheet());
+    }
     if (action === 'sync_and_setup' || action === 'sync') {
       const res = syncDaGitHubFeed();
       const trg = installaTriggerOrarioCacciatori();
