@@ -196,19 +196,26 @@ def estrai_via_zona(subject, body, comune):
 def estrai_telefono_da_testo(body):
     if not body:
         return ""
-    pulito = re.sub(r'\(\d{8,}\)', '', str(body))
-    pulito = re.sub(r'(?i)rif\.?\s*:?\s*\d+', '', pulito)
-    match_cell = re.search(r'(?<!\d)((?:\+39[\s\.\-]?)?3\d{2}[\s\.\-/]?\d{3}[\s\.\-/]?\d{4})(?!\d)', pulito)
-    if match_cell:
-        return re.sub(r'[^\d\+]', '', match_cell.group(1))
-    match_cell2 = re.search(r'(?<!\d)((?:\+39[\s\.\-]?)?3\d{1,2}[\s\.\-/]?\d{6,8})(?!\d)', pulito)
-    if match_cell2:
-        num = re.sub(r'[^\d\+]', '', match_cell2.group(1))
-        if 9 <= len(num.replace("+39", "")) <= 10:
-            return num
-    match_fisso = re.search(r'(?<!\d)(0922[\s\.\-/]?\d{5,7})(?!\d)', pulito)
-    if match_fisso:
-        return re.sub(r'[^\d]', '', match_fisso.group(1))
+    pulito = re.sub(r'\(\d{8,}\)', ' ', str(body))
+    pulito = re.sub(r'(?i)rif\.?\s*:?\s*\d+', ' ', pulito)
+    pulito = re.sub(r'€\s*[\d.,]+', ' ', pulito)
+    pulito = re.sub(r'(?i)[\d.,]+\s*(?:€|euro|mq|m2|m²|metri\s*quadri)', ' ', pulito)
+    for m in re.finditer(r'(?<!\d)((?:\+?39[\s.\-/]*|0039[\s.\-/]*)?3\d{2}(?:[\s.\-/]*\d){7,8})(?!\d)', pulito):
+        digits = re.sub(r'\D', '', m.group(1))
+        if digits.startswith('0039') and len(digits) > 12:
+            digits = digits[4:]
+        elif digits.startswith('39') and len(digits) > 10:
+            digits = digits[2:]
+        if digits.startswith('3') and 9 <= len(digits) <= 10:
+            return digits
+    for m in re.finditer(r'(?<!\d)((?:\+?39[\s.\-/]*|0039[\s.\-/]*)?0\d{1,3}(?:[\s.\-/]*\d){5,8})(?!\d)', pulito):
+        digits = re.sub(r'\D', '', m.group(1))
+        if digits.startswith('0039') and len(digits) > 12:
+            digits = digits[4:]
+        elif digits.startswith('39') and len(digits) > 10:
+            digits = digits[2:]
+        if digits.startswith('0') and 9 <= len(digits) <= 11:
+            return digits
     return ""
 
 
@@ -249,12 +256,28 @@ def estrai_nome_cognome_privato(adv_name, body=""):
     return nome_base or "Proprietario Privato"
 
 
+def _pulisci_testo_senza_firma_giancani(testo):
+    return re.sub(r'[—\-–•|]*\s*immobiliare\s+giancani\.?', '', str(testo or ""), flags=re.IGNORECASE).strip()
+
+
+def ha_descrizione_incompleta(item):
+    """Restituisce True se l'annuncio ha solo il titolo, testo < 30 caratteri o descrizione troncata."""
+    desc = _pulisci_testo_senza_firma_giancani(item.get("descrizione", ""))
+    tit = _pulisci_testo_senza_firma_giancani(item.get("titolo", ""))
+    if not desc or desc.lower() == tit.lower():
+        return True
+    if desc.endswith("...") or desc.endswith("…"):
+        return True
+    return len(desc) < 35
+
+
 def classifica_sospetti_agenzie_e_ribassi(immobili_dict):
     """
     Analizza tutti gli immobili del database e li smista rigorosamente in:
-    - 'privato' (Vero Proprietario Privato)
-    - 'sospetto_agenzia' (Falso privato: stesso utente/telefono con più immobili, aste, sigle agenzia/rif.)
-    - 'agenzia' (Agenzia immobiliare dichiarata, con calcolo automatico dei ribassi di prezzo)
+    - 'privato' (Vero Proprietario Privato, inclusi annunci con 'NO agenzia' / 'senza agenzia')
+    - 'sospetto_agenzia' (Falso privato per multi-immobile sullo stesso numero/account)
+    - 'agenzia' (Agenzia immobiliare dichiarata o rilevata da descrizione: Agenzia immobiliare,
+      immobiliare..., studio di consulenza, ID CRM annuncio, codici agenzia, ecc.)
     """
     # 1. Conta quanti immobili distinti ha ogni user_id, telefono o nome inserzionista
     conteggio_userid = {}
@@ -273,27 +296,39 @@ def classifica_sospetti_agenzie_e_ribassi(immobili_dict):
             conteggio_telefono[tel] = conteggio_telefono.get(tel, 0) + 1
 
         nome = str(it.get("nome_privato", "") or "").strip()
-        # Considera sospetto per nome se è un nome composto/specifico (non generico)
         if nome and nome != "Proprietario Privato" and (" " in nome or "utente" in nome.lower() or len(nome) > 10):
             conteggio_nome_specifico[nome.lower()] = conteggio_nome_specifico.get(nome.lower(), 0) + 1
 
-    # Pattern tipici di agenzie immobiliari, studi d'asta o intermediari camuffati da privati
-    pattern_testo_agenzia = re.compile(
-        r'(?i)\b(?:rif\s*[\.:]\s*[a-z0-9]+|cod\.?\s*annuncio|immobile\s+in\s+asta|asta\s+giudiziaria|'
-        r'tribunale\s+di|offerta\s+minima|vendita\s+senza\s+incanto|studio\s+di\s+consulenza|'
-        r'agenzia\s+immobiliare|nostra\s+esclusiva|proponiamo\s+in\s+vendita|per\s+info\s+e\s+visite\s+in\s+ufficio|'
-        r'incarico\s+di\s+mediazione|provvigione)\b'
+    pattern_no_agenzia = re.compile(
+        r'(?i)\b(?:no(?:\s+ad?)?|senza|astenersi|non\s+(?:si\s+)?(?:accettano|voglio|desidero)|escluse)\s+'
+        r'(?:telemarketing|intermediari|agenzi[ae])\b'
+    )
+    pattern_non_ag_immobiliare = re.compile(
+        r'(?i)\b(?:unit[aà]|compless[oi]|ben[ei]|mercat[oi]|valor[ei]|settor[ei]|patrimoni[oi]|credit[oi]|asset)\s+immobiliare\b'
+    )
+    pattern_agenzia_crm_testo = re.compile(
+        r'(?i)\b(?:agenzia\s+immobiliare(?:\s+[a-z0-9àèéìòù\.&\-]+){0,3}|'
+        r'studio\s+di\s+consulenza(?:\s+[a-z0-9àèéìòù\.&\-]+){0,3}|'
+        r'studio\s+immobiliare(?:\s+[a-z0-9àèéìòù\.&\-]+){0,3}|'
+        r'consulenza\s+immobiliare|consulente\s+immobiliare|mediazione\s+immobiliare|intermediazione\s+immobiliare|'
+        r'immobiliare\s+(?!giancani\b)[a-z0-9àèéìòù&\-]{2,}(?:\s+[a-z0-9àèéìòù&\-]{2,})?|'
+        r'gruppo\s+immobiliare|rete\s+immobiliare|'
+        r'id(?:\s+(?:annuncio|crm|immobile|pratica))?\s*[:#]?\s*[a-z]*\d{3,}|'
+        r'cod(?:ice)?\.?\s*(?:annuncio|crm|agenzia|rif)\s*[:#]?\s*[a-z0-9\-]{2,}|'
+        r'rif\.?\s*(?:annuncio|crm|agenzia|immobile)?\s*[:#]?\s*[a-z0-9\-]{2,}|'
+        r'immobile\s+in\s+asta|asta\s+giudiziaria|tribunale\s+di|offerta\s+minima|vendita\s+senza\s+incanto|'
+        r'nostra\s+esclusiva|proponiamo\s+in\s+vendita|per\s+info\s+e\s+visite\s+in\s+ufficio|'
+        r'trattativa\s+riservata\s+in\s+agenzia|incarico\s+di\s+(?:vendita|mediazione)|provvigione|'
+        r'tecnocasa|remax|re/max|gabetti|tempocasa|frimm|toscano|engel|grimaldi|professionecasa|fondocasa|capitalhouse|kiron|affiliato|solo\s+affitti)\b'
     )
     pattern_nome_agenzia = re.compile(
         r'(?i)\b(?:immobiliare|agenzia|studio|srl|srls|spa|group|case|aste|remax|re/max|tecnocasa|'
-        r'gabetti|frimm|tempocasa|engel| Toscano|capitalhouse|mediazioni|servizi|consulting)\b'
+        r'gabetti|frimm|tempocasa|engel|toscano|capitalhouse|mediazioni|servizi|consulting)\b'
     )
 
-    # Blacklist numeri di telefono di agenzie immobiliari segnalati dal titolare
     TELEFONI_AGENZIE_SEGNALATE = {"3284670316"}
 
     for item_id, it in immobili_dict.items():
-        # Calcolo storico prezzi e ribassi (sia per Agenzie che per Privati)
         p_attuale = parse_prezzo_numerico(it.get("prezzo", ""))
         p_iniziale = parse_prezzo_numerico(it.get("prezzo_iniziale", "")) or p_attuale
         if p_iniziale > 0 and not it.get("prezzo_iniziale"):
@@ -317,23 +352,56 @@ def classifica_sospetti_agenzie_e_ribassi(immobili_dict):
             it["is_privato"] = False
             it["is_sospetto_agenzia"] = False
             it["categoria_classificazione"] = "agenzia"
+            it["tipologia_venditore"] = "agenzia"
             it["nome_agenzia"] = it.get("nome_agenzia") if it.get("nome_agenzia") not in ("", "Privato") else f"Agenzia ({tel_clean_chk})"
             it["motivo_sospetto"] = ""
             continue
 
-        # Se è già un'agenzia dichiarata
-        if not it.get("is_privato", False):
+        desc_no_brand = _pulisci_testo_senza_firma_giancani(it.get("descrizione", ""))
+        testo_completo = f"{it.get('titolo', '')} {desc_no_brand}".strip()
+        testo_pulito = pattern_non_ag_immobiliare.sub(" ", testo_completo)
+        ha_no_agenzia = bool(pattern_no_agenzia.search(testo_pulito))
+        testo_senza_negazioni = pattern_no_agenzia.sub(" ", testo_pulito)
+
+        nome_adv = str(it.get("nome_privato") or it.get("nome_inserzionista") or "").strip()
+        match_ag_testo = pattern_agenzia_crm_testo.search(testo_senza_negazioni)
+        match_ag_nome = pattern_nome_agenzia.search(nome_adv) if nome_adv else None
+
+        # Regola esplicita utente: "se c'è NO agenzia quelli sono privati" (a meno che l'inserzionista non sia palesemente società/studio)
+        if ha_no_agenzia and not match_ag_testo and not match_ag_nome and it.get("is_privato", True):
+            it["is_privato"] = True
             it["is_sospetto_agenzia"] = False
-            it["categoria_classificazione"] = "agenzia"
+            it["categoria_classificazione"] = "privato"
+            it["tipologia_venditore"] = "privato"
+            it["nome_agenzia"] = "Privato"
             it["motivo_sospetto"] = ""
             continue
 
-        # Verifica se il "Privato" è in realtà un SOSPETTO AGENZIA
+        # Regola esplicita utente: se descrizione/CRM contiene Agenzia immobiliare, immobiliare..., studio di consulenza, ID CRM -> sezione Agenzia
+        if not it.get("is_privato", False) or match_ag_testo or match_ag_nome:
+            it["is_privato"] = False
+            it["is_sospetto_agenzia"] = False
+            it["categoria_classificazione"] = "agenzia"
+            it["tipologia_venditore"] = "agenzia"
+            m_brand = re.search(
+                r'(?i)\b(?:agenzia\s+immobiliare|studio\s+di\s+consulenza|studio\s+immobiliare|immobiliare)\s+(?!giancani\b)[a-z0-9àèéìòù&\-]+(?:\s+[a-z0-9àèéìòù&\-]+){0,2}',
+                testo_senza_negazioni,
+            )
+            detected = (
+                (m_brand.group(0).strip() if m_brand else "")
+                or (nome_adv if match_ag_nome else "")
+                or (match_ag_testo.group(0).strip() if match_ag_testo else "")
+            )
+            if it.get("nome_agenzia") in ("", "Privato", None) or it.get("nome_agenzia") == "Incarico Di Vendita":
+                it["nome_agenzia"] = detected[:38].title() if detected else (f"Agenzia ({tel_clean_chk})" if tel_clean_chk else "Agenzia Immobiliare")
+            it["motivo_sospetto"] = ""
+            continue
+
+        # Verifica residua solo per multi-annuncio sullo stesso numero/account (sospetto_agenzia)
         motivi = []
         uid = str(it.get("user_id", "") or "").strip()
         tel = re.sub(r'\D', '', str(it.get("telefono", "") or ""))
         nome = str(it.get("nome_privato", "") or "").strip()
-        testo_completo = f"{it.get('titolo', '')} {it.get('descrizione', '')}"
 
         if uid and conteggio_userid.get(uid, 0) >= 2:
             motivi.append(f"Stesso account con {conteggio_userid[uid]} immobili in vendita")
@@ -341,12 +409,6 @@ def classifica_sospetti_agenzie_e_ribassi(immobili_dict):
             motivi.append(f"Stesso numero ({tel}) presente su {conteggio_telefono[tel]} annunci diversi")
         if nome and conteggio_nome_specifico.get(nome.lower(), 0) >= 2:
             motivi.append(f"Inserzionista '{nome}' con {conteggio_nome_specifico[nome.lower()]} immobili pubblicati")
-        if pattern_nome_agenzia.search(nome):
-            motivi.append(f"Nome inserzionista aziendale/professionale ('{nome}')")
-
-        match_kw = pattern_testo_agenzia.search(testo_completo)
-        if match_kw:
-            motivi.append(f"Formula da agenzia/asta nel testo ('{match_kw.group(0)}')")
 
         if motivi:
             it["is_sospetto_agenzia"] = True
@@ -420,6 +482,7 @@ def aggiorna_e_pulisci_memoria_30gg(db):
             scaduti_rimossi.append(key)
 
     db["memoria_invii_30gg"] = memoria_attiva
+    perm = db.setdefault("contattati_permanenti", {})
 
     # Aggiorna lo stato su ciascun immobile in db['immobili']
     for item_id, it in db.get("immobili", {}).items():
@@ -432,15 +495,28 @@ def aggiorna_e_pulisci_memoria_30gg(db):
             or (memoria_attiva.get(f"TEL_{tel_raw}") if tel_raw else None)
             or (memoria_attiva.get(f"EMAIL_{em_clean}") if em_clean else None)
         )
-        if rec_mem:
+        is_perm = bool(
+            perm.get(item_id)
+            or (tel_clean and perm.get(f"TEL_{tel_clean}"))
+            or (tel_raw and perm.get(f"TEL_{tel_raw}"))
+            or (em_clean and perm.get(f"EMAIL_{em_clean}"))
+        )
+        if rec_mem or is_perm:
             it["contattato_30gg"] = True
-            it["ultimo_invio_presentazione"] = rec_mem.get("data_invio", "")
-            it["giorni_allo_sblocco"] = rec_mem.get("giorni_rimanenti", 30)
-            it["canale_ultimo_invio"] = rec_mem.get("canale", "WHATSAPP")
+            it["contattato_permanente"] = True
+            if rec_mem:
+                it["ultimo_invio_presentazione"] = rec_mem.get("data_invio", "")
+                it["canale_ultimo_invio"] = rec_mem.get("canale", "WHATSAPP")
+            it["giorni_allo_sblocco"] = 9999
+            it["scaduto_30gg_da_ricontattare"] = False
+            # Registra in memoria permanente per non riproporlo mai più
+            if item_id: perm[item_id] = True
+            if tel_clean: perm[f"TEL_{tel_clean}"] = True
+            if tel_raw: perm[f"TEL_{tel_raw}"] = True
+            if em_clean: perm[f"EMAIL_{em_clean}"] = True
         else:
-            if it.get("contattato_30gg"):
-                it["scaduto_30gg_da_ricontattare"] = True
             it["contattato_30gg"] = False
+            it["contattato_permanente"] = False
             it["giorni_allo_sblocco"] = 0
 
     return scaduti_rimossi
@@ -565,12 +641,10 @@ def pubblica_su_github_pages(file_paths_map):
 
 def invia_report_giornaliero_contatti_telegram(db, html_path=None):
     """
-    Invia su Telegram il report giornaliero (e ad ogni aggiornamento) che indica:
-    - Quanti nuovi numeri di privati sono pronti da contattare su WhatsApp (1-Click dal cellulare)
-    - Quanti contatti sono pronti da contattare via Email
-    - Quanti clienti hanno superato 1 mese (30 giorni) e vanno ricontattati con la presentazione
-    - Quanti ribassi di agenzie immobiliari e sospetti agenzie sono stati rilevati
+    Disabilitato su richiesta utente: il bot aggiorna l'app/GitHub Pages senza inviare notifiche Telegram.
     """
+    print("  [Telegram Report] Invio su Telegram disabilitato — Immobiliare Giancani")
+    return
     token = CONFIG["telegram"]["bot_token"]
     chat_id = CONFIG["telegram"]["chat_id"]
     if not token or not chat_id:
@@ -584,29 +658,40 @@ def invia_report_giornaliero_contatti_telegram(db, html_path=None):
 
     wa_da_contattare = [
         x for x in privati_puri
-        if x.get("telefono") and not x.get("contattato_30gg", False)
+        if x.get("telefono")
+        and not x.get("contattato_30gg", False)
+        and not x.get("contattato_permanente", False)
+        and not x.get("notificato_telegram", False)
     ]
     email_da_contattare = [
         x for x in privati_puri
-        if x.get("email_contatto") and not x.get("contattato_30gg", False)
+        if x.get("email_contatto")
+        and not x.get("contattato_30gg", False)
+        and not x.get("contattato_permanente", False)
+        and not x.get("notificato_telegram", False)
     ]
-    ricontattare_dopo_30gg = [
-        x for x in privati_puri
-        if x.get("scaduto_30gg_da_ricontattare", False) and not x.get("contattato_30gg", False)
-    ]
+    if not wa_da_contattare and not email_da_contattare:
+        return  # Nessun nuovo annuncio non ancora notificato: evita duplicati su Telegram
+
+    ricontattare_dopo_30gg = []
     in_memoria_30gg = [
         x for x in privati_puri
-        if x.get("contattato_30gg", False)
+        if x.get("contattato_30gg", False) or x.get("contattato_permanente", False)
     ]
 
-    # Elenco anteprima dei primi 6 numeri pronti da cliccare su WhatsApp
+    # Elenco anteprima dei primi 6 numeri pronti da cliccare su WhatsApp (e segna come notificati)
     anteprima_numeri = ""
     for idx, p in enumerate(wa_da_contattare[:6], 1):
+        p["notificato_telegram"] = True
         nome_p = sanitizza_testo_anti_pirata(p.get("nome_privato", "Privato"))
         com_p = sanitizza_testo_anti_pirata(p.get("comune", ""))
         tel_p = p.get("telefono", "")
         prz_p = p.get("prezzo", "")
         anteprima_numeri += f"  {idx}) 👤 <b>{nome_p}</b> ({com_p}) — 📞 <code>{tel_p}</code> ({prz_p})\n"
+    for p in wa_da_contattare[6:]:
+        p["notificato_telegram"] = True
+    for p in email_da_contattare:
+        p["notificato_telegram"] = True
 
     if not anteprima_numeri:
         anteprima_numeri = "  <i>Tutti i numeri attuali sono già stati contattati (in memoria per 30 giorni)</i>\n"
@@ -681,7 +766,8 @@ def invia_report_giornaliero_contatti_telegram(db, html_path=None):
 
 
 def invia_notifica_telegram(item, event_type="NUOVO_PRIVATO", old_price=None, old_agency=None):
-    token = CONFIG["telegram"]["bot_token"]
+    print("  [Telegram Notifica] Invio su Telegram disabilitato — Immobiliare Giancani")
+    return
     chat_id = CONFIG["telegram"]["chat_id"]
     if not token or not chat_id:
         return
@@ -811,23 +897,46 @@ def arricchisci_dettaglio_annuncio(page, item):
         page.wait_for_timeout(1200)
         soup = BeautifulSoup(page.content(), "lxml")
         next_data = soup.find("script", id="__NEXT_DATA__")
-        if not next_data or not next_data.string:
-            return item
-        data = json.loads(next_data.string)
-        ad = data.get("props", {}).get("pageProps", {}).get("ad", {})
-        if not ad:
-            return item
+        body_full = ""
+        adv_name_det = ""
+        phone_det = ""
+        is_company_det = None
 
-        adv_detail = ad.get("advertiser", {})
-        adv_name_det = str(adv_detail.get("name", "") or "").strip()
-        phone_det = str(adv_detail.get("phone", "") or "").strip()
-        if phone_det in ("0", "None", "null"):
-            phone_det = ""
+        if next_data and next_data.string:
+            data = json.loads(next_data.string)
+            ad = data.get("props", {}).get("pageProps", {}).get("ad", {})
+            if ad:
+                adv_detail = ad.get("advertiser", {})
+                adv_name_det = str(adv_detail.get("name", "") or "").strip()
+                phone_det = str(adv_detail.get("phone", "") or "").strip()
+                if "company" in adv_detail:
+                    is_company_det = bool(adv_detail.get("company"))
+                if phone_det in ("0", "None", "null"):
+                    phone_det = ""
+                body_full = str(ad.get("body", "") or "").strip()
 
-        body_full = ad.get("body", "")
-        if body_full and len(body_full) > len(item.get("descrizione", "")):
+        # Fallback DOM per portali generici o pagine senza __NEXT_DATA__
+        if not body_full:
+            for sel in ["[class*='AdDescription']", "[data-testid*='description']", "#description", ".description", "article"]:
+                el = soup.select_one(sel)
+                if el:
+                    cand = el.get_text("\n", strip=True)
+                    if len(cand) > len(body_full):
+                        body_full = cand
+            if not body_full:
+                meta_d = soup.find("meta", attrs={"name": "description"})
+                if meta_d and meta_d.get("content"):
+                    body_full = str(meta_d.get("content") or "").strip()
+
+        desc_curr_clean = _pulisci_testo_senza_firma_giancani(item.get("descrizione", ""))
+        tit_clean = _pulisci_testo_senza_firma_giancani(item.get("titolo", ""))
+        if body_full and (desc_curr_clean.lower() == tit_clean.lower() or len(body_full) > len(desc_curr_clean)):
             item["descrizione"] = formatta_testo_colonna_f(body_full, item.get("titolo", ""))
             item["via_zona"] = estrai_via_zona(item.get("titolo", ""), body_full, item.get("comune", ""))
+
+        if is_company_det is True:
+            item["is_privato"] = False
+            item["nome_agenzia"] = adv_name_det or item.get("nome_agenzia") or "Agenzia"
 
         if not item.get("telefono"):
             item["telefono"] = phone_det or estrai_telefono_da_testo(body_full)
@@ -985,12 +1094,12 @@ def estrai_portale_generico(page_html, fonte_nome, base_url):
         href_low = full_url.lower()
         if not any(kw in href_low for kw in ["/annunc", "/casa", "/appartament", "/villa", "/immobil", "/vendita", "/dettaglio", ".htm", ".html"]):
             continue
-        if any(skip in href_low for skip in ["login", "registr", "privacy", "cookie", "contatti", "pubblica", "facebook.com", "instagram.com"]):
+        if any(skip in href_low for skip in ["login", "registr", "privacy", "cookie", "contatti", "pubblica", "facebook.com", "instagram.com", "provincia-di-", "in-vendita-senza-agenzia-provincia"]):
             continue
 
         card = a.find_parent(["article", "li", "div", "section"])
         testo_card = card.get_text(" ", strip=True) if card else a.get_text(" ", strip=True)
-        if len(testo_card) < 25 or len(testo_card) > 1800:
+        if len(testo_card) < 25 or len(testo_card) > 8000:
             continue
 
         testo_low = testo_card.lower()
@@ -1170,10 +1279,23 @@ def esegui_ciclo_scansione():
                 visti_in_questo_giro.add(ann["id"])
                 annunci_unici.append(ann)
 
+        # Arricchisci con testo integrale dell'annuncio sia i nuovi annunci sia quelli esistenti con descrizione mancante/troncata
+        da_arricchire = []
         for item in annunci_unici:
-            if item["id"] not in immobili_db and item.get("is_privato", False):
-                if len(item.get("descrizione", "")) < 60:
-                    arricchisci_dettaglio_annuncio(page, item)
+            if item["id"] not in immobili_db or ha_descrizione_incompleta(immobili_db[item["id"]]):
+                if ha_descrizione_incompleta(item):
+                    da_arricchire.append(item)
+        # Completa anche eventuali record già in DB privi di descrizione completa (max 45 per ciclo)
+        id_in_giro = {x["id"] for x in da_arricchire}
+        extra_db = sorted(
+            [v for k, v in immobili_db.items() if k not in id_in_giro and v.get("url") and ha_descrizione_incompleta(v)],
+            key=lambda x: str(x.get("ultimo_rilevamento") or x.get("timestamp") or ""),
+            reverse=True,
+        )[:max(0, 45 - len(da_arricchire))]
+        for item in da_arricchire[:45]:
+            arricchisci_dettaglio_annuncio(page, item)
+        for item_old in extra_db:
+            arricchisci_dettaglio_annuncio(page, item_old)
 
         browser.close()
         print("[Playwright] Browser chiuso regolarmente. — Immobiliare Giancani")

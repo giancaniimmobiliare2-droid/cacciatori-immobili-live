@@ -1346,7 +1346,7 @@ Antonio Giancani
               ${{badgeStato}}
             </div>
             <div class="text-xs font-bold text-slate-800">${{it.titolo}} — <span class="text-emerald-700">${{it.prezzo}}</span> (<span class="text-slate-600">${{it.superficie}}</span>)</div>
-            <div class="text-[11px] text-slate-500 line-clamp-3">📄 Colonna F: ${{it.descrizione}}</div>
+            <div class="text-[11px] text-slate-500 whitespace-pre-line break-words">📄 Colonna F: ${{it.descrizione}}</div>
           </div>
 
           <div class="flex flex-wrap items-center gap-2 w-full md:w-auto">
@@ -1449,7 +1449,7 @@ Antonio Giancani
 
             <div class="bg-slate-50 p-3 rounded-xl border border-slate-200/80 text-xs text-slate-700">
               <div class="font-bold text-slate-900 text-[11px] mb-1">📄 Testo Colonna F:</div>
-              <p class="line-clamp-3 whitespace-pre-line">${{it.descrizione}}</p>
+              <p class="whitespace-pre-line break-words">${{it.descrizione}}</p>
             </div>
           </div>
         </div>
