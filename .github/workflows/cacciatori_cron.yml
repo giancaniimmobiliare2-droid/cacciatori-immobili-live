@@ -30,6 +30,7 @@ jobs:
           elif [ -f "bot_python/requirements.txt" ]; then
             pip install -r bot_python/requirements.txt
           fi
+          pip install --no-cache-dir openpyxl requests
           playwright install --with-deps chromium
 
       - name: Esegui Scansione Cacciatori di Immobili — Immobiliare Giancani
@@ -55,3 +56,11 @@ jobs:
           fi
           git pull --rebase --autostash origin main || (git rebase --abort 2>/dev/null || true; git pull -s recursive -X ours origin main)
           git push origin main
+
+      - name: 📊 Sincronizza Google Sheet Live Cacciatori (Immobiliare Giancani)
+        env:
+          CLASP_OAUTH_JSON: ${{ secrets.CLASP_OAUTH_JSON }}
+        run: |
+          if [ -n "$CLASP_OAUTH_JSON" ] && [ -f "cacciatori_immobili/sync_cacciatori_to_sheet.py" ]; then
+            python cacciatori_immobili/sync_cacciatori_to_sheet.py || echo "⚠️ Sync Sheet non bloccante"
+          fi

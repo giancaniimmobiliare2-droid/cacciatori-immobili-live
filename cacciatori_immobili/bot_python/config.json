@@ -19,7 +19,9 @@
     "chat_id": "1723292483"
   },
   "google_apps_script": {
-    "webhook_url": "https://script.google.com/macros/s/AKfycbwEeH82YCSoOc-KRZx6pSQa_k3Kb5i252_Ajljlo20IOBinGiqA1E0ZE_2gKljHpLu3/exec"
+    "webhook_url": "https://script.google.com/macros/s/AKfycbyN-G1ZaFCSqTqJGPBosK1VWachl-dW-MT-k_lbJ5lSeME8Ado2TLnRtYWF3nQNGUz-/exec",
+    "spreadsheet_id": "1YJkAPMHQYIsRSGwy0aZfhXx2hPOL1GaSSdt2gTHyY60",
+    "spreadsheet_url": "https://docs.google.com/spreadsheets/d/1YJkAPMHQYIsRSGwy0aZfhXx2hPOL1GaSSdt2gTHyY60/edit"
   },
   "settings": {
     "user_agent_rotate": true,
