@@ -380,6 +380,9 @@ def genera_html_resoconto(highlight_item=None, output_path=None):
           </p>
         </div>
         <div class="flex items-center gap-2">
+          <a href="contatto_rapido_privati.html" class="bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs font-black px-3 py-2 rounded-xl flex items-center gap-1.5">
+            ⚡ Contatto Rapido IA
+          </a>
           <button onclick="sincronizzaMemoriaCloud(true)" class="bg-slate-800 hover:bg-slate-700 text-amber-400 border border-slate-700 text-xs font-bold px-3 py-2 rounded-xl flex items-center gap-1.5">
             <i class="fa-solid fa-cloud-arrow-down"></i> Sync Memoria Cloud
           </button>

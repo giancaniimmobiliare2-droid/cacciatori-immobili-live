@@ -49,7 +49,7 @@ DB_PATH = os.path.join(BASE_DIR, "cacciatore_db.json")
 
 GITHUB_REPO_PAGES = os.getenv("GITHUB_REPO_PAGES", "giancaniimmobiliare2-droid/cacciatori-immobili-live")
 GITHUB_PAGES_URL = f"https://giancaniimmobiliare2-droid.github.io/cacciatori-immobili-live/cacciatori.html"
-GITHUB_API_TOKEN = os.getenv("GITHUB_TOKEN", "")
+GITHUB_API_TOKEN = os.getenv("GITHUB_TOKEN", "") or os.getenv("GITHUB_TOKEN_DROID", "")
 
 # Caricamento configurazione
 if os.path.exists(CONFIG_PATH):

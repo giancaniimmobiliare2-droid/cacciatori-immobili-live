@@ -30,7 +30,6 @@ jobs:
           elif [ -f "bot_python/requirements.txt" ]; then
             pip install -r bot_python/requirements.txt
           fi
-          pip install --no-cache-dir openpyxl requests
           playwright install --with-deps chromium
 
       - name: Esegui Scansione Cacciatori di Immobili — Immobiliare Giancani
@@ -46,21 +45,35 @@ jobs:
             python bot_python/cacciatore_bot.py
           fi
 
-      - name: Salva e Sincronizza Storico Database (cacciatore_db.json)
+      - name: 🤖 Classificazione IA Gratuita & Dashboard 1-Click Privati
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GROQ_API_KEY_BACKUP: ${{ secrets.GROQ_API_KEY_BACKUP }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
         run: |
-          git config --global user.name "Cacciatori Bot — Immobiliare Giancani"
-          git config --global user.email "bot@immobiliaregiancani.it"
-          git add -A "*cacciatore_db.json"
-          if ! git diff --staged --quiet; then
-            git commit -m "chore(cacciatori): aggiornamento database immobili [skip ci] — Immobiliare Giancani"
+          if [ -f "cacciatori_immobili/bot_python/ai_contatto_rapido.py" ]; then
+            python cacciatori_immobili/bot_python/ai_contatto_rapido.py --provider auto || echo "⚠️ Contatto Rapido IA non bloccante"
           fi
-          git pull --rebase --autostash origin main || (git rebase --abort 2>/dev/null || true; git pull -s recursive -X ours origin main)
-          git push origin main
 
-      - name: 📊 Sincronizza Google Sheet Live Cacciatori (Immobiliare Giancani)
+      - name: 📦 Installa openpyxl per Sync Sheet
+        run: |
+          pip install --no-cache-dir openpyxl requests
+
+      - name: 📊 Sincronizza DB Live su Google Sheet (Immobiliare Giancani)
         env:
           CLASP_OAUTH_JSON: ${{ secrets.CLASP_OAUTH_JSON }}
         run: |
           if [ -n "$CLASP_OAUTH_JSON" ] && [ -f "cacciatori_immobili/sync_cacciatori_to_sheet.py" ]; then
             python cacciatori_immobili/sync_cacciatori_to_sheet.py || echo "⚠️ Sync Sheet non bloccante"
           fi
+
+      - name: Salva e Sincronizza Database + Contatto Rapido 1-Click
+        run: |
+          git config --global user.name "Cacciatori Bot — Immobiliare Giancani"
+          git config --global user.email "bot@immobiliaregiancani.it"
+          git add -A "*cacciatore_db.json" "*contatto_rapido_privati.html" "*contatto_rapido_privati.csv"
+          if ! git diff --staged --quiet; then
+            git commit -m "chore(cacciatori): aggiornamento DB + Contatto Rapido IA [skip ci] — Immobiliare Giancani"
+          fi
+          git pull --rebase origin main || (git rebase --abort 2>/dev/null || true; git pull --no-rebase -X ours -m "chore(cacciatori): merge pages [skip ci]" origin main)
+          git push origin main
