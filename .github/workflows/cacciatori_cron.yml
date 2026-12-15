@@ -75,5 +75,5 @@ jobs:
           if ! git diff --staged --quiet; then
             git commit -m "chore(cacciatori): aggiornamento DB + Contatto Rapido IA [skip ci] — Immobiliare Giancani"
           fi
-          git pull --rebase origin main || (git rebase --abort 2>/dev/null || true; git pull --no-rebase -X ours -m "chore(cacciatori): merge pages [skip ci]" origin main)
+          git pull --rebase origin main || (git rebase --abort 2>/dev/null || true; git pull --no-rebase --no-edit -X ours origin main)
           git push origin main
