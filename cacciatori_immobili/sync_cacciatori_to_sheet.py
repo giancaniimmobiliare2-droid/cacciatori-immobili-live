@@ -127,9 +127,9 @@ def _carica_feed_preferendo_locale():
     return json.loads(urllib.request.urlopen(f"{FEED_URL}?ts={os.getpid()}", timeout=25).read().decode("utf-8"))
 
 
-def _leggi_agenzie_segnalate_da_sheet(access_tok):
-    """Preserva le segnalazioni manuali AGENZIE_SEGNALATE dallo Sheet live prima del PATCH."""
-    ids, tels, rows = set(), set(), []
+def _leggi_stato_manuale_da_sheet(access_tok):
+    """Preserva AGENZIE_SEGNALATE e MEMORIA_30GG dallo Sheet live prima del PATCH."""
+    ids, tels, rows, mem_sheet = set(), set(), [], {}
     try:
         r = requests.get(
             f"https://www.googleapis.com/drive/v3/files/{SHEET_ID}/export?mimeType=application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
@@ -154,16 +154,32 @@ def _leggi_agenzie_segnalate_da_sheet(access_tok):
                         tels.add(tel_s)
                     if id_s or tel_s:
                         rows.append([id_s, tel_s, dt_s, mot_s])
+            if "MEMORIA_30GG" in wb_cur.sheetnames:
+                shm = wb_cur["MEMORIA_30GG"]
+                for idx, row in enumerate(shm.iter_rows(values_only=True)):
+                    if idx == 0:
+                        continue
+                    k_m = str(row[0] or "").strip() if len(row) > 0 else ""
+                    if k_m:
+                        mem_sheet[k_m] = {
+                            "id": str(row[1] or "").strip() if len(row) > 1 else "",
+                            "canale": str(row[2] or "") if len(row) > 2 else "",
+                            "telefono": str(row[3] or "") if len(row) > 3 else "",
+                            "email_contatto": str(row[4] or "") if len(row) > 4 else "",
+                            "nota": str(row[5] or "") if len(row) > 5 else "",
+                            "data_invio": str(row[6] or "") if len(row) > 6 else "",
+                            "comune": str(row[7] or "") if len(row) > 7 else "",
+                        }
             wb_cur.close()
     except Exception:
         pass
-    return ids, tels, rows
+    return ids, tels, rows, mem_sheet
 
 
 def sync_live_feed_to_google_sheet():
     feed = _carica_feed_preferendo_locale()
     access_tok = _get_drive_access_token()
-    seg_ids, seg_tels, seg_rows = _leggi_agenzie_segnalate_da_sheet(access_tok)
+    seg_ids, seg_tels, seg_rows, mem_sheet = _leggi_stato_manuale_da_sheet(access_tok)
 
     imm_map = feed.get("immobili", {})
     all_items = sorted(
@@ -191,7 +207,7 @@ def sync_live_feed_to_google_sheet():
         else:
             priv_rows.append(row)
 
-    mem_map = feed.get("memoria_invii_30gg", {})
+    mem_map = {**mem_sheet, **(feed.get("memoria_invii_30gg") or {})}
     mem_headers = ["CHIAVE", "ID_ANNUNCIO", "CANALE", "TELEFONO", "EMAIL", "COL_F_DETTAGLIO", "DATA_INVIO", "COMUNE"]
     mem_rows = [
         [
