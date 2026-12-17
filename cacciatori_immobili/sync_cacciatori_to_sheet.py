@@ -12,6 +12,7 @@ import requests
 
 SHEET_ID = "1YJkAPMHQYIsRSGwy0aZfhXx2hPOL1GaSSdt2gTHyY60"
 FEED_URL = "https://giancaniimmobiliare2-droid.github.io/cacciatori-immobili-live/cacciatore_db.json"
+SHEET_WEBAPP_URL = "https://script.google.com/macros/s/AKfycbyN-G1ZaFCSqTqJGPBosK1VWachl-dW-MT-k_lbJ5lSeME8Ado2TLnRtYWF3nQNGUz-/exec"
 
 HEADERS_CACCIATORI = [
     "ID_ANNUNCIO", "CATEGORIA", "COMUNE", "TITOLO", "PREZZO",
@@ -126,8 +127,44 @@ def _carica_feed_preferendo_locale():
     return json.loads(urllib.request.urlopen(f"{FEED_URL}?ts={os.getpid()}", timeout=25).read().decode("utf-8"))
 
 
+def _leggi_agenzie_segnalate_da_sheet(access_tok):
+    """Preserva le segnalazioni manuali AGENZIE_SEGNALATE dallo Sheet live prima del PATCH."""
+    ids, tels, rows = set(), set(), []
+    try:
+        r = requests.get(
+            f"https://www.googleapis.com/drive/v3/files/{SHEET_ID}/export?mimeType=application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+            headers={"Authorization": f"Bearer {access_tok}"},
+            timeout=25,
+        )
+        if r.status_code == 200:
+            import io
+            wb_cur = openpyxl.load_workbook(io.BytesIO(r.content), read_only=True, data_only=True)
+            if "AGENZIE_SEGNALATE" in wb_cur.sheetnames:
+                sh = wb_cur["AGENZIE_SEGNALATE"]
+                for idx, row in enumerate(sh.iter_rows(values_only=True)):
+                    if idx == 0:
+                        continue
+                    id_s = str(row[0] or "").strip() if len(row) > 0 else ""
+                    tel_s = re.sub(r"\D", "", str(row[1] or ""))[-9:] if len(row) > 1 else ""
+                    dt_s = str(row[2] or "") if len(row) > 2 else ""
+                    mot_s = str(row[3] or "") if len(row) > 3 else ""
+                    if id_s:
+                        ids.add(id_s)
+                    if len(tel_s) >= 8:
+                        tels.add(tel_s)
+                    if id_s or tel_s:
+                        rows.append([id_s, tel_s, dt_s, mot_s])
+            wb_cur.close()
+    except Exception:
+        pass
+    return ids, tels, rows
+
+
 def sync_live_feed_to_google_sheet():
     feed = _carica_feed_preferendo_locale()
+    access_tok = _get_drive_access_token()
+    seg_ids, seg_tels, seg_rows = _leggi_agenzie_segnalate_da_sheet(access_tok)
+
     imm_map = feed.get("immobili", {})
     all_items = sorted(
         [{**v, "id": v.get("id") or k} for k, v in imm_map.items()],
@@ -137,6 +174,13 @@ def sync_live_feed_to_google_sheet():
 
     priv_rows, ag_rows, sosp_rows, all_rows = [], [], [], []
     for it in all_items:
+        id_str = str(it.get("id") or "").strip()
+        tel9 = re.sub(r"\D", "", str(it.get("telefono") or ""))[-9:]
+        if id_str in seg_ids or (len(tel9) >= 8 and tel9 in seg_tels):
+            it["categoria_classificazione"] = "agenzia"
+            it["is_privato"] = False
+            if not it.get("nome_agenzia") or it.get("nome_agenzia") == "Privato":
+                it["nome_agenzia"] = f"Agenzia ({tel9})" if tel9 else "Agenzia Segnalata"
         row = _map_row(it)
         cat = str(it.get("categoria_classificazione") or ("privato" if it.get("is_privato", True) else "agenzia")).lower()
         all_rows.append(row)
@@ -165,6 +209,7 @@ def sync_live_feed_to_google_sheet():
     _write_tab(wb, "SOSPETTI_AGENZIE", HEADERS_CACCIATORI, sosp_rows, "D97706")
     _write_tab(wb, "TUTTI_IMMOBILI", HEADERS_CACCIATORI, all_rows, "0F172A")
     _write_tab(wb, "MEMORIA_30GG", mem_headers, mem_rows, "7C3AED")
+    _write_tab(wb, "AGENZIE_SEGNALATE", ["ID_ANNUNCIO", "TELEFONO", "DATA_SEGNALAZIONE", "MOTIVO"], seg_rows, "991B1B")
 
     riep_headers = ["PARAMETRO", "VALORE", "FONTE", "AGGIORNATO_FEED", "NOTE", "COL_F_RIEPILOGO"]
     riep_rows = [
@@ -180,7 +225,6 @@ def sync_live_feed_to_google_sheet():
         tmp_xlsx = tf.name
     try:
         wb.save(tmp_xlsx)
-        access_tok = _get_drive_access_token()
         with open(tmp_xlsx, "rb") as f:
             up = requests.patch(
                 f"https://www.googleapis.com/upload/drive/v3/files/{SHEET_ID}?uploadType=media",
