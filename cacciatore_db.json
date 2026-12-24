@@ -24690,7 +24690,7 @@
       "ultimo_rilevamento": "2026-12-24T18:50:22.922760",
       "contattato_permanente": false,
       "ai_stato": "privato",
-      "ai_motivo": "Privato, senza agenzia",
+      "ai_motivo": "Vendita diretta",
       "ai_nome_contatto": "Proprietario Privato",
       "ai_messaggio_pronto": "Buongiorno, ho visto il Suo annuncio per Appartamento da Privato a Porto Empedocle, Via Marullo 8 a Agrigento. Collaboro con clienti referenziati realmente interessati alla zona e vorrei chiederLe se l'immobile è ancora disponibile per poter fissare un breve contatto telefonico. — Immobiliare Giancani"
     },
@@ -24739,7 +24739,7 @@
       "ultimo_rilevamento": "2026-12-24T18:50:22.922933",
       "contattato_permanente": false,
       "ai_stato": "privato",
-      "ai_motivo": "Privato, senza agenzia",
+      "ai_motivo": "Vendita diretta",
       "ai_nome_contatto": "Proprietario Privato",
       "ai_messaggio_pronto": "Buongiorno, ho visto il Suo annuncio per Casa indipendente da Privato a Caltabellotta, Via la Sala 7 a Agrigento. Collaboro con clienti referenziati realmente interessati alla zona e vorrei chiederLe se l'immobile è ancora disponibile per poter fissare un breve contatto telefonico. — Immobiliare Giancani"
     },
@@ -24788,7 +24788,7 @@
       "ultimo_rilevamento": "2026-12-24T18:50:22.923071",
       "contattato_permanente": false,
       "ai_stato": "privato",
-      "ai_motivo": "Privato, senza agenzia",
+      "ai_motivo": "Vendita diretta",
       "ai_nome_contatto": "Proprietario Privato",
       "ai_messaggio_pronto": "Buongiorno, ho visto il Suo annuncio per Appartamento da Privato a Agrigento, Via San Vito 2 a Agrigento. Collaboro con clienti referenziati realmente interessati alla zona e vorrei chiederLe se l'immobile è ancora disponibile per poter fissare un breve contatto telefonico. — Immobiliare Giancani"
     },
@@ -24837,7 +24837,7 @@
       "ultimo_rilevamento": "2026-12-24T18:50:22.923236",
       "contattato_permanente": false,
       "ai_stato": "privato",
-      "ai_motivo": "Privato, senza agenzia",
+      "ai_motivo": "Vendita diretta",
       "ai_nome_contatto": "Proprietario Privato",
       "ai_messaggio_pronto": "Buongiorno, ho visto il Suo annuncio per Trilocale da Privato a Porto Empedocle, Via Lipari 38 a Agrigento. Collaboro con clienti referenziati realmente interessati alla zona e vorrei chiederLe se l'immobile è ancora disponibile per poter fissare un breve contatto telefonico. — Immobiliare Giancani"
     },
@@ -24886,7 +24886,7 @@
       "ultimo_rilevamento": "2026-12-24T18:50:22.923393",
       "contattato_permanente": false,
       "ai_stato": "privato",
-      "ai_motivo": "Privato, senza agenzia",
+      "ai_motivo": "Vendita diretta",
       "ai_nome_contatto": "Proprietario Privato",
       "ai_messaggio_pronto": "Buongiorno, ho visto il Suo annuncio per Monolocale da Privato a Agrigento, Frazione Contrada Fontanelle, Via Alessio di Giovanni 26 a Agrigento. Collaboro con clienti referenziati realmente interessati alla zona e vorrei chiederLe se l'immobile è ancora disponibile per poter fissare un breve contatto telefonico. — Immobiliare Giancani"
     },
@@ -25033,7 +25033,7 @@
       "ultimo_rilevamento": "2026-12-24T18:50:22.923586",
       "contattato_permanente": false,
       "ai_stato": "privato",
-      "ai_motivo": "Privato, senza agenzia",
+      "ai_motivo": "Vendita diretta",
       "ai_nome_contatto": "Proprietario Privato",
       "ai_messaggio_pronto": "Buongiorno, ho visto il Suo annuncio per Appartamenti in vendita da privato provincia di Agrigento a Agrigento. Collaboro con clienti referenziati realmente interessati alla zona e vorrei chiederLe se l'immobile è ancora disponibile per poter fissare un breve contatto telefonico. — Immobiliare Giancani"
     },
@@ -25082,7 +25082,7 @@
       "ultimo_rilevamento": "2026-12-24T18:50:22.923665",
       "contattato_permanente": false,
       "ai_stato": "privato",
-      "ai_motivo": "Privato, senza agenzia",
+      "ai_motivo": "vendita senza provvigioni",
       "ai_nome_contatto": "Proprietario Privato",
       "ai_messaggio_pronto": "Buongiorno, ho visto il Suo annuncio per Ville singole e a schiera in vendita senza provvigioni provincia di Agrigento a Agrigento. Collaboro con clienti referenziati realmente interessati alla zona e vorrei chiederLe se l'immobile è ancora disponibile per poter fissare un breve contatto telefonico. — Immobiliare Giancani"
     },
@@ -30423,7 +30423,7 @@
       "contattato_permanente": false,
       "ultimo_rilevamento": "2026-12-24T18:50:53.982166",
       "ai_stato": "privato",
-      "ai_motivo": "Appartamento in vendita Agrigento",
+      "ai_motivo": "Appartamento in vendita",
       "ai_nome_contatto": "Proprietario Privato",
       "ai_messaggio_pronto": "Buongiorno, ho visto il Suo annuncio per Appartamento in vendita a Agrigento. Collaboro con clienti referenziati realmente interessati alla zona e vorrei chiederLe se l'immobile è ancora disponibile per poter fissare un breve contatto telefonico. — Immobiliare Giancani"
     },
@@ -38382,6 +38382,270 @@
       "ai_nome_contatto": "Proprietario Privato",
       "ai_messaggio_pronto": "Buongiorno, ho visto il Suo annuncio per Quadrilocale da Privato a Sciacca, Via Conzo 6 a Agrigento. Collaboro con clienti referenziati realmente interessati alla zona e vorrei chiederLe se l'immobile è ancora disponibile per poter fissare un breve contatto telefonico. — Immobiliare Giancani"
     },
+    "SUB-673038566": {
+      "id": "SUB-673038566",
+      "user_id": "109302343",
+      "fonte": "Subito.it",
+      "comune": "Agrigento",
+      "titolo": "3 LOCALI A AGRIGENTO",
+      "via_zona": "3 LOCALI A AGRIGENTO",
+      "tipologia": "Appartamenti",
+      "locali": "3",
+      "bagni": "2",
+      "superficie": "100 metri quadri",
+      "prezzo": "47000 €",
+      "prezzo_iniziale": "47000 €",
+      "is_privato": false,
+      "tipologia_venditore": "agenzia",
+      "nome_privato": "",
+      "nome_inserzionista": "AGRIGENTO MEDIAZIONI d.i.",
+      "nome_agenzia": "AGRIGENTO MEDIAZIONI d.i.",
+      "telefono": "3518488645",
+      "email_contatto": "",
+      "email": "AGRIGENTO MEDIAZIONI d.i.",
+      "note": "Agenzia: AGRIGENTO MEDIAZIONI d.i.",
+      "url": "https://www.subito.it/appartamenti/3-locali-a-agrigento-agrigento-673038566.htm",
+      "foto_url": "https://images.sbito.it/api/v1/sbt-ads-images-pro/images/77/771971ae-459b-4aea-be5b-335d4e0a5245?rule=gallery-desktop-1x-auto",
+      "latitudine": "37.306937",
+      "longitudine": "13.5838028",
+      "descrizione": "V. Manzoni proponiamo in vendita un trilocale di 90 metri quadri situato al piano terra, ideale per chi è alla ricerca di una casa comoda e funzionale, con il vantaggio di uno spazio esterno privato. L'appartamento è composto da una camera da letto, una cameretta, un ampio salone, una cucina abitabile e un doppio servizio. A completare la soluzione troviamo un terrazzo, perfetto per godersi momenti di relax all'aria aperta o trascorrere piacevoli momenti in compagnia. Grazie alla disposizione degli ambienti, l'immobile si presta alle esigenze di famiglie, coppie o di chi desidera una casa con spazi ben organizzati. La posizione, a pochi passi dalle scuole e dalle principali vie della zona, permette inoltre di raggiungere comodamente i servizi di uso quotidiano. Vuoi fissare un appuntamento? Puoi contattarci allo 0922.188.22.40 dal lunedì al venerdì dalle 09:00 alle 13:00 e dalle 15:30 alle 20:00, e il sabato dalle 09:00 alle 13:00 e dalle 16:00 alle 18:00. In alternativa, puoi inviarci direttamente un messaggio su WhatsApp al 351.848.86.45. La nostra agenzia, su richiesta, mette a disposizione dei propri clienti un consulente specializzato in mediazione creditizia e assicurativa. Contattaci per una consulenza gratuita e per scoprire la soluzione più adatta alle tue esigenze. — Immobiliare Giancani",
+      "timestamp": "2026-12-24T23:30:23.842533",
+      "storico_prezzi": [
+        {
+          "data": "2026-12-24",
+          "prezzo": "47000 €"
+        }
+      ],
+      "ribasso_importo": 0,
+      "ribasso_percentuale": 0.0,
+      "ha_ribasso": false,
+      "is_sospetto_agenzia": false,
+      "categoria_classificazione": "agenzia",
+      "motivo_sospetto": "",
+      "contattato_30gg": false,
+      "contattato_permanente": false,
+      "giorni_allo_sblocco": 0
+    },
+    "SUB-673036911": {
+      "id": "SUB-673036911",
+      "user_id": "109302343",
+      "fonte": "Subito.it",
+      "comune": "Agrigento",
+      "titolo": "MAGAZZINO A AGRIGENTO",
+      "via_zona": "MAGAZZINO A AGRIGENTO",
+      "tipologia": "Uffici e Locali commerciali",
+      "locali": "2",
+      "bagni": "2",
+      "superficie": "50 metri quadri",
+      "prezzo": "10000 €",
+      "prezzo_iniziale": "10000 €",
+      "is_privato": false,
+      "tipologia_venditore": "agenzia",
+      "nome_privato": "",
+      "nome_inserzionista": "AGRIGENTO MEDIAZIONI d.i.",
+      "nome_agenzia": "AGRIGENTO MEDIAZIONI d.i.",
+      "telefono": "3518488645",
+      "email_contatto": "",
+      "email": "AGRIGENTO MEDIAZIONI d.i.",
+      "note": "Agenzia: AGRIGENTO MEDIAZIONI d.i.",
+      "url": "https://www.subito.it/uffici-locali-commerciali/magazzino-a-agrigento-agrigento-673036911.htm",
+      "foto_url": "https://images.sbito.it/api/v1/sbt-ads-images-pro/images/6a/6a790618-c6cb-4686-8c53-2b0bdac3ef7e?rule=gallery-desktop-1x-auto",
+      "latitudine": "37.3130359",
+      "longitudine": "13.5780244",
+      "descrizione": "V. Santa Maria dei Greci - Nel cuore di Agrigento Centro, proponiamo in vendita una cantina di 50 metri quadri situato al piano terra. L'immobile offre due locali spaziosi e due bagni, garantendo funzionalità e praticità. Questo magazzino rappresenta un'opportunità interessante per chi desidera personalizzare gli spazi, essendo da ristrutturare. La posizione strategica al piano terra facilita l'accesso e la movimentazione delle merci, rendendolo ideale per attività commerciali o per chi cerca un investimento nel cuore pulsante di Agrigento. Vuoi fissare un appuntamento? Puoi contattarci allo 0922.188.22.40 dal lunedì al venerdì dalle 09:00 alle 13:00 e dalle 15:30 alle 20:00 e il sabato dalle 09:00 alle 13:00 e dalle 16:00 alle 18:00 oppure inviarci direttamente un messaggio su Whatsapp 351.848.86.45 La nostra agenzia, su richiesta, mette a disposizione dei propri clienti un consulente che si occupa della mediazione creditizia e assicurativa. Contattataci per una consulenza gratuita e per sapere quale sia la soluzione più adatta alle tue esigenze. — Immobiliare Giancani",
+      "timestamp": "2026-12-24T23:30:23.842740",
+      "storico_prezzi": [
+        {
+          "data": "2026-12-24",
+          "prezzo": "10000 €"
+        }
+      ],
+      "ribasso_importo": 0,
+      "ribasso_percentuale": 0.0,
+      "ha_ribasso": false,
+      "is_sospetto_agenzia": false,
+      "categoria_classificazione": "agenzia",
+      "motivo_sospetto": "",
+      "contattato_30gg": false,
+      "contattato_permanente": false,
+      "giorni_allo_sblocco": 0
+    },
+    "SUB-673032125": {
+      "id": "SUB-673032125",
+      "user_id": "109302343",
+      "fonte": "Subito.it",
+      "comune": "Agrigento",
+      "titolo": "4 LOCALI A AGRIGENTO",
+      "via_zona": "zona comoda",
+      "tipologia": "Appartamenti",
+      "locali": "4",
+      "bagni": "2",
+      "superficie": "120 metri quadri",
+      "prezzo": "69000 €",
+      "prezzo_iniziale": "69000 €",
+      "is_privato": false,
+      "tipologia_venditore": "agenzia",
+      "nome_privato": "",
+      "nome_inserzionista": "AGRIGENTO MEDIAZIONI d.i.",
+      "nome_agenzia": "AGRIGENTO MEDIAZIONI d.i.",
+      "telefono": "3518488645",
+      "email_contatto": "",
+      "email": "AGRIGENTO MEDIAZIONI d.i.",
+      "note": "Agenzia: AGRIGENTO MEDIAZIONI d.i.",
+      "url": "https://www.subito.it/appartamenti/4-locali-a-agrigento-agrigento-673032125.htm",
+      "foto_url": "https://images.sbito.it/api/v1/sbt-ads-images-pro/images/a0/a0d9dce5-91a0-400a-8786-b4134bf63e4c?rule=gallery-desktop-1x-auto",
+      "latitudine": "37.3110207",
+      "longitudine": "13.5894773",
+      "descrizione": "V.Papa Luciani - Proponiamo in vendita un appartamento, situato al primo piano di un edificio dotato di ascensore. L'immobile si distingue per le generose metrature e per la disposizione degli ambienti, offrendo interessanti possibilità per chi è alla ricerca di una soluzione abitativa spaziosa, funzionale e da personalizzare secondo le proprie esigenze. La distribuzione interna comprende un ingresso, una cucina con annessa lavanderia, una camera da letto, una cameretta, un ampio soggiorno, uno studio, un ripostiglio e due bagni. Gli spazi ampi e ben distinti consentono di organizzare al meglio la vita quotidiana, con ambienti dedicati al relax, alla convivialità e alle attività lavorative o personali. L'ampio soggiorno e lo studio rappresentano un valore aggiunto, offrendo molteplici possibilità di utilizzo e valorizzazione. La posizione strategica, a breve distanza dal centro cittadino, rende questa proprietà particolarmente interessante per chi desidera vivere in una zona comoda, con i principali servizi e le attività commerciali facilmente raggiungibili. Una soluzione ideale per chi cerca una casa dalle ampie dimensioni, da valorizzare secondo il proprio stile e le proprie necessità, oppure per chi desidera investire in un immobile con interessanti potenzialità. Vuoi fissare un appuntamento? Puoi contattarci allo 0922.188.22.40 dal lunedì al venerdì dalle 09:00 alle 13:00 e dalle 15:30 alle 20:00 e il sabato dalle 09:00 alle 13:00 e dalle 16:00 alle 18:00 oppure inviarci direttamente un messaggio su Whatsapp 351.848.86.45 La nostra agenzia, su richiesta, mette a disposizione dei propri clienti un consulente che si occupa della mediazione creditizia e assicurativa. Contattataci per una consulenza gratuita e per sapere quale sia la soluzione più adatta alle tue esigenze. — Immobiliare Giancani",
+      "timestamp": "2026-12-24T23:30:23.843008",
+      "storico_prezzi": [
+        {
+          "data": "2026-12-24",
+          "prezzo": "69000 €"
+        }
+      ],
+      "ribasso_importo": 0,
+      "ribasso_percentuale": 0.0,
+      "ha_ribasso": false,
+      "is_sospetto_agenzia": false,
+      "categoria_classificazione": "agenzia",
+      "motivo_sospetto": "",
+      "contattato_30gg": false,
+      "contattato_permanente": false,
+      "giorni_allo_sblocco": 0
+    },
+    "SUB-673030921": {
+      "id": "SUB-673030921",
+      "user_id": "11933960",
+      "fonte": "Subito.it",
+      "comune": "Agrigento",
+      "titolo": "Appartamento metri quadri 145 semiautonomo panoramico",
+      "via_zona": "viale regione siciliana",
+      "tipologia": "Appartamenti",
+      "locali": "7",
+      "bagni": "1",
+      "superficie": "145 metri quadri",
+      "prezzo": "35000 €",
+      "prezzo_iniziale": "35000 €",
+      "is_privato": false,
+      "tipologia_venditore": "agenzia",
+      "nome_privato": "",
+      "nome_inserzionista": "Agenzia",
+      "nome_agenzia": "Agenzia",
+      "telefono": "",
+      "email_contatto": "",
+      "email": "Agenzia",
+      "note": "Agenzia: Agenzia",
+      "url": "https://www.subito.it/appartamenti/appartamento-mq-145-semiautonomo-panoramico-agrigento-673030921.htm",
+      "foto_url": "https://images.sbito.it/api/v1/sbt-ads-images-pro/images/72/72b11be2-afe3-42c4-9d60-9b13c373db40?rule=gallery-desktop-1x-auto",
+      "latitudine": "",
+      "longitudine": "",
+      "descrizione": "E' IN VENDITA ad Agrigento, in viale regione siciliana, su strada statale 118 Agrigento/Raffadali, in un piccolo stabile di soli 3 livelli con soli 3 appartamenti a livello, con ingresso semiautonomo, senza spese condominiali. A soli 3 km dal centro di Agrigento, in zona semiperiferica molto tranquilla, con molta privacy. Suddiviso in cucina abitabile, con camino, bagno, ripostiglio e n. 3 camere da letto, tutte le stanze balconate con balcone terrazzino, che cinge a 180 gradi l' intero appartamento, con vista panoramica aperta, sgombre con AI di mobili e cose rispetto allo stato reale. immobile regolare urbanisticamente pronto al rogito, approfitta del calo dei tassi dei mutui, in agenzia sapremo indirizzarti alle migliori opportunita' creditizie proposte daglli Istituti di credito. Devi vendere o comprare casa, contattaci, noi sappiamo come si fa. Certificazione energetica classe G. DI FALCO REAL ESTATE SRL — Immobiliare Giancani",
+      "timestamp": "2026-12-24T23:30:23.843179",
+      "storico_prezzi": [
+        {
+          "data": "2026-12-24",
+          "prezzo": "35000 €"
+        }
+      ],
+      "ribasso_importo": 0,
+      "ribasso_percentuale": 0.0,
+      "ha_ribasso": false,
+      "is_sospetto_agenzia": false,
+      "categoria_classificazione": "agenzia",
+      "motivo_sospetto": "",
+      "contattato_30gg": false,
+      "contattato_permanente": false,
+      "giorni_allo_sblocco": 0
+    },
+    "CAS-867aaa486d": {
+      "id": "CAS-867aaa486d",
+      "user_id": "",
+      "fonte": "CasaDaPrivato.it",
+      "comune": "Agrigento",
+      "titolo": "Santa Margherita di Belice",
+      "via_zona": "Santa Margherita di Belice",
+      "tipologia": "Immobile",
+      "locali": "",
+      "bagni": "",
+      "superficie": "Non specificata",
+      "prezzo": "Su richiesta",
+      "prezzo_iniziale": "Su richiesta",
+      "is_privato": true,
+      "tipologia_venditore": "privato",
+      "nome_privato": "Proprietario Privato",
+      "nome_inserzionista": "Proprietario Privato",
+      "nome_agenzia": "Privato",
+      "telefono": "",
+      "email_contatto": "",
+      "email": "Proprietario Privato",
+      "note": "Proprietario: Proprietario Privato | Tel: Protetto su annuncio",
+      "url": "https://www.casadaprivato.it/annunci-vendita/immobili/agrigento-santa_margherita_di_belice",
+      "foto_url": "",
+      "latitudine": "",
+      "longitudine": "",
+      "descrizione": "2 annunci di immobili e case in vendita da privati a Santa Margherita di Belice. Trova la tua casa su CasaDaPrivato.it — Immobiliare Giancani",
+      "timestamp": "2026-12-24T23:31:03.541604",
+      "storico_prezzi": [
+        {
+          "data": "2026-12-24",
+          "prezzo": "Su richiesta"
+        }
+      ],
+      "ribasso_importo": 0,
+      "ribasso_percentuale": 0.0,
+      "ha_ribasso": false,
+      "is_sospetto_agenzia": false,
+      "categoria_classificazione": "privato",
+      "motivo_sospetto": "",
+      "contattato_30gg": false,
+      "contattato_permanente": false,
+      "giorni_allo_sblocco": 0
+    },
+    "CAS-6aa0707754": {
+      "id": "CAS-6aa0707754",
+      "user_id": "",
+      "fonte": "CasaDaPrivato.it",
+      "comune": "Agrigento",
+      "titolo": "Quadrilocale da Privato a Sciacca, Via Conzo 6",
+      "via_zona": "Via Conzo 6 Quadrilocale da Privato",
+      "tipologia": "Immobile",
+      "locali": "",
+      "bagni": "",
+      "superficie": "87 metri quadri",
+      "prezzo": "Su richiesta",
+      "prezzo_iniziale": "Su richiesta",
+      "is_privato": true,
+      "tipologia_venditore": "privato",
+      "nome_privato": "Proprietario Privato",
+      "nome_inserzionista": "Proprietario Privato",
+      "nome_agenzia": "Privato",
+      "telefono": "",
+      "email_contatto": "",
+      "email": "Proprietario Privato",
+      "note": "Fonte: CasaDaPrivato.it | Tel: Su annuncio",
+      "url": "https://www.casadaprivato.it/appartamenti/appartamento-trilocale-87-mq-e-terrazzo-in-centro-storico-agrigento-427037",
+      "foto_url": "",
+      "latitudine": "",
+      "longitudine": "",
+      "descrizione": "Quadrilocale da Privato a Sciacca, Via Conzo 6 Appartamento trilocale 87 metri quadri. e terrazzo in centro storico Posizione strategica (a due passi da Porta Palermo e Corso Vittorio Emanuele vicino Palazzo Steripin ... 4 locali 87 metri quadri 2 bagni Climatizzazione • Secondo piano • Balcone — Immobiliare Giancani",
+      "timestamp": "2026-12-24T23:31:03.541896",
+      "storico_prezzi": [
+        {
+          "data": "2026-12-24",
+          "prezzo": "Su richiesta"
+        }
+      ],
+      "ribasso_importo": 0,
+      "ribasso_percentuale": 0.0,
+      "ha_ribasso": false,
+      "is_sospetto_agenzia": false,
+      "categoria_classificazione": "privato",
+      "motivo_sospetto": "",
+      "contattato_30gg": false,
+      "contattato_permanente": false,
+      "giorni_allo_sblocco": 0
+    },
     "CAS-939d7dad03": {
       "id": "CAS-939d7dad03",
       "user_id": "",
@@ -38424,11 +38688,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "contattato_permanente": false,
-      "giorni_allo_sblocco": 0,
-      "ai_stato": "privato",
-      "ai_motivo": "vendita privato",
-      "ai_nome_contatto": "Proprietario Privato",
-      "ai_messaggio_pronto": "Buongiorno, ho visto il Suo annuncio per Appartamento da Privato a Campobello di Licata, Via Federico Fellini 10 a Agrigento. Collaboro con clienti referenziati realmente interessati alla zona e vorrei chiederLe se l'immobile è ancora disponibile per poter fissare un breve contatto telefonico. — Immobiliare Giancani"
+      "giorni_allo_sblocco": 0
     },
     "CAS-822e455df5": {
       "id": "CAS-822e455df5",
@@ -38472,11 +38732,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "contattato_permanente": false,
-      "giorni_allo_sblocco": 0,
-      "ai_stato": "privato",
-      "ai_motivo": "Vendita diretta",
-      "ai_nome_contatto": "Proprietario Privato",
-      "ai_messaggio_pronto": "Buongiorno, ho visto il Suo annuncio per Appartamento da Privato a Casteltermini, Via Onorevole Luigi Giglia 2 a Agrigento. Collaboro con clienti referenziati realmente interessati alla zona e vorrei chiederLe se l'immobile è ancora disponibile per poter fissare un breve contatto telefonico. — Immobiliare Giancani"
+      "giorni_allo_sblocco": 0
     },
     "CAS-ac993256e8": {
       "id": "CAS-ac993256e8",
@@ -38520,11 +38776,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "contattato_permanente": false,
-      "giorni_allo_sblocco": 0,
-      "ai_stato": "privato",
-      "ai_motivo": "Vendita diretta",
-      "ai_nome_contatto": "Proprietario Privato",
-      "ai_messaggio_pronto": "Buongiorno, ho visto il Suo annuncio per Altro da Privato a Licata, Via Gaetano de pasquali 46 a Agrigento. Collaboro con clienti referenziati realmente interessati alla zona e vorrei chiederLe se l'immobile è ancora disponibile per poter fissare un breve contatto telefonico. — Immobiliare Giancani"
+      "giorni_allo_sblocco": 0
     },
     "CAS-1c370d326c": {
       "id": "CAS-1c370d326c",
@@ -38568,11 +38820,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "contattato_permanente": false,
-      "giorni_allo_sblocco": 0,
-      "ai_stato": "privato",
-      "ai_motivo": "Vendita diretta",
-      "ai_nome_contatto": "Proprietario Privato",
-      "ai_messaggio_pronto": "Buongiorno, ho visto il Suo annuncio per Appartamento da Privato a Porto Empedocle, Via Marullo 8 a Agrigento. Collaboro con clienti referenziati realmente interessati alla zona e vorrei chiederLe se l'immobile è ancora disponibile per poter fissare un breve contatto telefonico. — Immobiliare Giancani"
+      "giorni_allo_sblocco": 0
     },
     "CAS-abc17871f3": {
       "id": "CAS-abc17871f3",
@@ -38616,11 +38864,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "contattato_permanente": false,
-      "giorni_allo_sblocco": 0,
-      "ai_stato": "privato",
-      "ai_motivo": "Vendita diretta",
-      "ai_nome_contatto": "Proprietario Privato",
-      "ai_messaggio_pronto": "Buongiorno, ho visto il Suo annuncio per Casa indipendente da Privato a Caltabellotta, Via la Sala 7 a Agrigento. Collaboro con clienti referenziati realmente interessati alla zona e vorrei chiederLe se l'immobile è ancora disponibile per poter fissare un breve contatto telefonico. — Immobiliare Giancani"
+      "giorni_allo_sblocco": 0
     },
     "CAS-1c0c85c885": {
       "id": "CAS-1c0c85c885",
@@ -38664,11 +38908,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "contattato_permanente": false,
-      "giorni_allo_sblocco": 0,
-      "ai_stato": "privato",
-      "ai_motivo": "Vendita diretta",
-      "ai_nome_contatto": "Proprietario Privato",
-      "ai_messaggio_pronto": "Buongiorno, ho visto il Suo annuncio per Appartamento da Privato a Agrigento, Via San Vito 2 a Agrigento. Collaboro con clienti referenziati realmente interessati alla zona e vorrei chiederLe se l'immobile è ancora disponibile per poter fissare un breve contatto telefonico. — Immobiliare Giancani"
+      "giorni_allo_sblocco": 0
     },
     "CAS-c72934b18c": {
       "id": "CAS-c72934b18c",
@@ -38712,11 +38952,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "contattato_permanente": false,
-      "giorni_allo_sblocco": 0,
-      "ai_stato": "privato",
-      "ai_motivo": "Vendita diretta",
-      "ai_nome_contatto": "Proprietario Privato",
-      "ai_messaggio_pronto": "Buongiorno, ho visto il Suo annuncio per Trilocale da Privato a Porto Empedocle, Via Lipari 38 a Agrigento. Collaboro con clienti referenziati realmente interessati alla zona e vorrei chiederLe se l'immobile è ancora disponibile per poter fissare un breve contatto telefonico. — Immobiliare Giancani"
+      "giorni_allo_sblocco": 0
     },
     "CAS-adc0337b54": {
       "id": "CAS-adc0337b54",
@@ -38760,11 +38996,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "contattato_permanente": false,
-      "giorni_allo_sblocco": 0,
-      "ai_stato": "privato",
-      "ai_motivo": "Vendita diretta",
-      "ai_nome_contatto": "Proprietario Privato",
-      "ai_messaggio_pronto": "Buongiorno, ho visto il Suo annuncio per Monolocale da Privato a Agrigento, Frazione Contrada Fontanelle, Via Alessio di Giovanni 26 a Agrigento. Collaboro con clienti referenziati realmente interessati alla zona e vorrei chiederLe se l'immobile è ancora disponibile per poter fissare un breve contatto telefonico. — Immobiliare Giancani"
+      "giorni_allo_sblocco": 0
     },
     "CAS-d7ef9e1346": {
       "id": "CAS-d7ef9e1346",
@@ -38808,11 +39040,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "contattato_permanente": false,
-      "giorni_allo_sblocco": 0,
-      "ai_stato": "privato",
-      "ai_motivo": "Vendita diretta",
-      "ai_nome_contatto": "Proprietario Privato",
-      "ai_messaggio_pronto": "Buongiorno, ho visto il Suo annuncio per Appartamenti in vendita da privato provincia di Agrigento a Agrigento. Collaboro con clienti referenziati realmente interessati alla zona e vorrei chiederLe se l'immobile è ancora disponibile per poter fissare un breve contatto telefonico. — Immobiliare Giancani"
+      "giorni_allo_sblocco": 0
     },
     "CAS-e09bfd42b9": {
       "id": "CAS-e09bfd42b9",
@@ -38856,11 +39084,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "contattato_permanente": false,
-      "giorni_allo_sblocco": 0,
-      "ai_stato": "privato",
-      "ai_motivo": "vendita senza provvigioni",
-      "ai_nome_contatto": "Proprietario Privato",
-      "ai_messaggio_pronto": "Buongiorno, ho visto il Suo annuncio per Ville singole e a schiera in vendita senza provvigioni provincia di Agrigento a Agrigento. Collaboro con clienti referenziati realmente interessati alla zona e vorrei chiederLe se l'immobile è ancora disponibile per poter fissare un breve contatto telefonico. — Immobiliare Giancani"
+      "giorni_allo_sblocco": 0
     },
     "CAS-68b44548ca": {
       "id": "CAS-68b44548ca",
@@ -38904,11 +39128,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "contattato_permanente": false,
-      "giorni_allo_sblocco": 0,
-      "ai_stato": "privato",
-      "ai_motivo": "vendita senza commissioni",
-      "ai_nome_contatto": "Proprietario Privato",
-      "ai_messaggio_pronto": "Buongiorno, ho visto il Suo annuncio per Case indipendenti in vendita senza commissioni provincia di Agrigento a Agrigento. Collaboro con clienti referenziati realmente interessati alla zona e vorrei chiederLe se l'immobile è ancora disponibile per poter fissare un breve contatto telefonico. — Immobiliare Giancani"
+      "giorni_allo_sblocco": 0
     },
     "CAS-94d6b3ac0d": {
       "id": "CAS-94d6b3ac0d",
@@ -38952,11 +39172,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "contattato_permanente": false,
-      "giorni_allo_sblocco": 0,
-      "ai_stato": "privato",
-      "ai_motivo": "vendita da privati",
-      "ai_nome_contatto": "Proprietario Privato",
-      "ai_messaggio_pronto": "Buongiorno, ho visto il Suo annuncio per Rustici e Casali in vendita da privati provincia di Agrigento a Agrigento. Collaboro con clienti referenziati realmente interessati alla zona e vorrei chiederLe se l'immobile è ancora disponibile per poter fissare un breve contatto telefonico. — Immobiliare Giancani"
+      "giorni_allo_sblocco": 0
     },
     "CAS-67777d491b": {
       "id": "CAS-67777d491b",
@@ -39000,11 +39216,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "contattato_permanente": false,
-      "giorni_allo_sblocco": 0,
-      "ai_stato": "privato",
-      "ai_motivo": "vendita senza agenzia",
-      "ai_nome_contatto": "Proprietario Privato",
-      "ai_messaggio_pronto": "Buongiorno, ho visto il Suo annuncio per Nuove costruzioni in vendita senza agenzia provincia di Agrigento a Agrigento. Collaboro con clienti referenziati realmente interessati alla zona e vorrei chiederLe se l'immobile è ancora disponibile per poter fissare un breve contatto telefonico. — Immobiliare Giancani"
+      "giorni_allo_sblocco": 0
     },
     "CAS-a7bf1e8aaf": {
       "id": "CAS-a7bf1e8aaf",
@@ -39048,11 +39260,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "contattato_permanente": false,
-      "giorni_allo_sblocco": 0,
-      "ai_stato": "privato",
-      "ai_motivo": "vendita senza agenzia",
-      "ai_nome_contatto": "Proprietario Privato",
-      "ai_messaggio_pronto": "Buongiorno, ho visto il Suo annuncio per Terreni in vendita senza agenzia provincia di Agrigento a Agrigento. Collaboro con clienti referenziati realmente interessati alla zona e vorrei chiederLe se l'immobile è ancora disponibile per poter fissare un breve contatto telefonico. — Immobiliare Giancani"
+      "giorni_allo_sblocco": 0
     },
     "CAS-ec550bfce3": {
       "id": "CAS-ec550bfce3",
@@ -39096,11 +39304,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "contattato_permanente": false,
-      "giorni_allo_sblocco": 0,
-      "ai_stato": "privato",
-      "ai_motivo": "vendita senza agenzia",
-      "ai_nome_contatto": "Proprietario Privato",
-      "ai_messaggio_pronto": "Buongiorno, ho visto il Suo annuncio per Immobili e attività commerciali in vendita senza agenzia provincia di Agrigento a Agrigento. Collaboro con clienti referenziati realmente interessati alla zona e vorrei chiederLe se l'immobile è ancora disponibile per poter fissare un breve contatto telefonico. — Immobiliare Giancani"
+      "giorni_allo_sblocco": 0
     },
     "CAS-f7d6ead83a": {
       "id": "CAS-f7d6ead83a",
@@ -39144,11 +39348,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "contattato_permanente": false,
-      "giorni_allo_sblocco": 0,
-      "ai_stato": "privato",
-      "ai_motivo": "vendita da privati",
-      "ai_nome_contatto": "Proprietario Privato",
-      "ai_messaggio_pronto": "Buongiorno, ho visto il Suo annuncio per Box e Posti auto in vendita da privati provincia di Agrigento a Agrigento. Collaboro con clienti referenziati realmente interessati alla zona e vorrei chiederLe se l'immobile è ancora disponibile per poter fissare un breve contatto telefonico. — Immobiliare Giancani"
+      "giorni_allo_sblocco": 0
     },
     "CAS-4d32aa3b5c": {
       "id": "CAS-4d32aa3b5c",
@@ -39192,11 +39392,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "contattato_permanente": false,
-      "giorni_allo_sblocco": 0,
-      "ai_stato": "privato",
-      "ai_motivo": "vendita da privati",
-      "ai_nome_contatto": "Proprietario Privato",
-      "ai_messaggio_pronto": "Buongiorno, ho visto il Suo annuncio per Palazzi e Stabili in vendita da privati provincia di Agrigento a Agrigento. Collaboro con clienti referenziati realmente interessati alla zona e vorrei chiederLe se l'immobile è ancora disponibile per poter fissare un breve contatto telefonico. — Immobiliare Giancani"
+      "giorni_allo_sblocco": 0
     },
     "CAS-7723f2e0bc": {
       "id": "CAS-7723f2e0bc",
@@ -39240,11 +39436,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "contattato_permanente": false,
-      "giorni_allo_sblocco": 0,
-      "ai_stato": "privato",
-      "ai_motivo": "vendita senza commissioni",
-      "ai_nome_contatto": "Proprietario Privato",
-      "ai_messaggio_pronto": "Buongiorno, ho visto il Suo annuncio per Immobili residenziali in vendita senza commissioni provincia di Agrigento a Agrigento. Collaboro con clienti referenziati realmente interessati alla zona e vorrei chiederLe se l'immobile è ancora disponibile per poter fissare un breve contatto telefonico. — Immobiliare Giancani"
+      "giorni_allo_sblocco": 0
     },
     "CAS-44756b51ce": {
       "id": "CAS-44756b51ce",
@@ -39288,11 +39480,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "contattato_permanente": false,
-      "giorni_allo_sblocco": 0,
-      "ai_stato": "privato",
-      "ai_motivo": "affitto da privato",
-      "ai_nome_contatto": "Proprietario Privato",
-      "ai_messaggio_pronto": "Buongiorno, ho visto il Suo annuncio per Immobili in affitto da privato provincia di Agrigento a Agrigento. Collaboro con clienti referenziati realmente interessati alla zona e vorrei chiederLe se l'immobile è ancora disponibile per poter fissare un breve contatto telefonico. — Immobiliare Giancani"
+      "giorni_allo_sblocco": 0
     },
     "PCA-dcade6fa90": {
       "id": "PCA-dcade6fa90",
@@ -39336,11 +39524,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "contattato_permanente": false,
-      "giorni_allo_sblocco": 0,
-      "ai_stato": "privato",
-      "ai_motivo": "cerca casa vendita",
-      "ai_nome_contatto": "Proprietario Privato",
-      "ai_messaggio_pronto": "Buongiorno, ho visto il Suo annuncio per case e immobili in vendita a Agrigento. Collaboro con clienti referenziati realmente interessati alla zona e vorrei chiederLe se l'immobile è ancora disponibile per poter fissare un breve contatto telefonico. — Immobiliare Giancani"
+      "giorni_allo_sblocco": 0
     },
     "PCA-e84a98b0ca": {
       "id": "PCA-e84a98b0ca",
@@ -39384,11 +39568,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "contattato_permanente": false,
-      "giorni_allo_sblocco": 0,
-      "ai_stato": "privato",
-      "ai_motivo": "cerca casa vendita",
-      "ai_nome_contatto": "Proprietario Privato",
-      "ai_messaggio_pronto": "Buongiorno, ho visto il Suo annuncio per Agrigento e provincia a Agrigento. Collaboro con clienti referenziati realmente interessati alla zona e vorrei chiederLe se l'immobile è ancora disponibile per poter fissare un breve contatto telefonico. — Immobiliare Giancani"
+      "giorni_allo_sblocco": 0
     },
     "PCA-7f404c0450": {
       "id": "PCA-7f404c0450",
@@ -39432,11 +39612,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "contattato_permanente": false,
-      "giorni_allo_sblocco": 0,
-      "ai_stato": "privato",
-      "ai_motivo": "cerca casa vendita",
-      "ai_nome_contatto": "Proprietario Privato",
-      "ai_messaggio_pronto": "Buongiorno, ho visto il Suo annuncio per Agrigento a Agrigento. Collaboro con clienti referenziati realmente interessati alla zona e vorrei chiederLe se l'immobile è ancora disponibile per poter fissare un breve contatto telefonico. — Immobiliare Giancani"
+      "giorni_allo_sblocco": 0
     },
     "PCA-7c92170421": {
       "id": "PCA-7c92170421",
@@ -39480,11 +39656,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "contattato_permanente": false,
-      "giorni_allo_sblocco": 0,
-      "ai_stato": "privato",
-      "ai_motivo": "vendita villa 200k",
-      "ai_nome_contatto": "Proprietario Privato",
-      "ai_messaggio_pronto": "Buongiorno, ho visto il Suo annuncio per Villa a Agrigento fontanelle in viale sicilia a Agrigento. Collaboro con clienti referenziati realmente interessati alla zona e vorrei chiederLe se l'immobile è ancora disponibile per poter fissare un breve contatto telefonico. — Immobiliare Giancani"
+      "giorni_allo_sblocco": 0
     },
     "PCA-2d1c15a0c9": {
       "id": "PCA-2d1c15a0c9",
@@ -39528,11 +39700,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "contattato_permanente": false,
-      "giorni_allo_sblocco": 0,
-      "ai_stato": "privato",
-      "ai_motivo": "vendita appartamento 120k",
-      "ai_nome_contatto": "Proprietario Privato",
-      "ai_messaggio_pronto": "Buongiorno, ho visto il Suo annuncio per Appartamento a Agrigento monserrato in via isola d'elba a Agrigento. Collaboro con clienti referenziati realmente interessati alla zona e vorrei chiederLe se l'immobile è ancora disponibile per poter fissare un breve contatto telefonico. — Immobiliare Giancani"
+      "giorni_allo_sblocco": 0
     },
     "PCA-a435474798": {
       "id": "PCA-a435474798",
@@ -39576,11 +39744,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "contattato_permanente": false,
-      "giorni_allo_sblocco": 0,
-      "ai_stato": "privato",
-      "ai_motivo": "vendita appartamento 85k",
-      "ai_nome_contatto": "Proprietario Privato",
-      "ai_messaggio_pronto": "Buongiorno, ho visto il Suo annuncio per Appartamento a Agrigento san leone in via ferdinando magellano a Agrigento. Collaboro con clienti referenziati realmente interessati alla zona e vorrei chiederLe se l'immobile è ancora disponibile per poter fissare un breve contatto telefonico. — Immobiliare Giancani"
+      "giorni_allo_sblocco": 0
     },
     "PCA-173f9e1c19": {
       "id": "PCA-173f9e1c19",
@@ -39624,11 +39788,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "contattato_permanente": false,
-      "giorni_allo_sblocco": 0,
-      "ai_stato": "privato",
-      "ai_motivo": "vendita appartamento 55k",
-      "ai_nome_contatto": "Proprietario Privato",
-      "ai_messaggio_pronto": "Buongiorno, ho visto il Suo annuncio per Vendita Appartamento a Agrigento villaseta in via ludovico ariosto a Agrigento. Collaboro con clienti referenziati realmente interessati alla zona e vorrei chiederLe se l'immobile è ancora disponibile per poter fissare un breve contatto telefonico. — Immobiliare Giancani"
+      "giorni_allo_sblocco": 0
     },
     "PCA-e7cafa8140": {
       "id": "PCA-e7cafa8140",
@@ -39672,11 +39832,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "contattato_permanente": false,
-      "giorni_allo_sblocco": 0,
-      "ai_stato": "privato",
-      "ai_motivo": "vendita appartamento 80k",
-      "ai_nome_contatto": "Proprietario Privato",
-      "ai_messaggio_pronto": "Buongiorno, ho visto il Suo annuncio per Appartamento a Agrigento centro città in via francesco crispi a Agrigento. Collaboro con clienti referenziati realmente interessati alla zona e vorrei chiederLe se l'immobile è ancora disponibile per poter fissare un breve contatto telefonico. — Immobiliare Giancani"
+      "giorni_allo_sblocco": 0
     },
     "PCA-f18bea5a4c": {
       "id": "PCA-f18bea5a4c",
@@ -39720,11 +39876,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "contattato_permanente": false,
-      "giorni_allo_sblocco": 0,
-      "ai_stato": "privato",
-      "ai_motivo": "vendita appartamento 55k",
-      "ai_nome_contatto": "Proprietario Privato",
-      "ai_messaggio_pronto": "Buongiorno, ho visto il Suo annuncio per Vendita Appartamento a Agrigento centro città in via callicratide a Agrigento. Collaboro con clienti referenziati realmente interessati alla zona e vorrei chiederLe se l'immobile è ancora disponibile per poter fissare un breve contatto telefonico. — Immobiliare Giancani"
+      "giorni_allo_sblocco": 0
     },
     "PCA-6912974c6e": {
       "id": "PCA-6912974c6e",
@@ -39768,11 +39920,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "contattato_permanente": false,
-      "giorni_allo_sblocco": 0,
-      "ai_stato": "privato",
-      "ai_motivo": "vendita appartamento",
-      "ai_nome_contatto": "Proprietario Privato",
-      "ai_messaggio_pronto": "Buongiorno, ho visto il Suo annuncio per Appartamento a Agrigento in via mazzini a Agrigento. Collaboro con clienti referenziati realmente interessati alla zona e vorrei chiederLe se l'immobile è ancora disponibile per poter fissare un breve contatto telefonico. — Immobiliare Giancani"
+      "giorni_allo_sblocco": 0
     },
     "PCA-fa14d36961": {
       "id": "PCA-fa14d36961",
@@ -39816,11 +39964,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "contattato_permanente": false,
-      "giorni_allo_sblocco": 0,
-      "ai_stato": "privato",
-      "ai_motivo": "Villa in vendita",
-      "ai_nome_contatto": "Proprietario Privato",
-      "ai_messaggio_pronto": "Buongiorno, ho visto il Suo annuncio per Villa a Agrigento villaggio mosè in via dei fiumi a Agrigento. Collaboro con clienti referenziati realmente interessati alla zona e vorrei chiederLe se l'immobile è ancora disponibile per poter fissare un breve contatto telefonico. — Immobiliare Giancani"
+      "giorni_allo_sblocco": 0
     },
     "PCA-2e963410ae": {
       "id": "PCA-2e963410ae",
@@ -39864,11 +40008,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "contattato_permanente": false,
-      "giorni_allo_sblocco": 0,
-      "ai_stato": "privato",
-      "ai_motivo": "Appartamento in vendita",
-      "ai_nome_contatto": "Proprietario Privato",
-      "ai_messaggio_pronto": "Buongiorno, ho visto il Suo annuncio per Appartamento a Agrigento in via giuseppe garibaldi 135 a Agrigento. Collaboro con clienti referenziati realmente interessati alla zona e vorrei chiederLe se l'immobile è ancora disponibile per poter fissare un breve contatto telefonico. — Immobiliare Giancani"
+      "giorni_allo_sblocco": 0
     },
     "PCA-226d5a7bf5": {
       "id": "PCA-226d5a7bf5",
@@ -39912,11 +40052,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "contattato_permanente": false,
-      "giorni_allo_sblocco": 0,
-      "ai_stato": "privato",
-      "ai_motivo": "Appartamento in vendita",
-      "ai_nome_contatto": "Proprietario Privato",
-      "ai_messaggio_pronto": "Buongiorno, ho visto il Suo annuncio per Appartamento a Agrigento campo sportivo in via san leonardo a Agrigento. Collaboro con clienti referenziati realmente interessati alla zona e vorrei chiederLe se l'immobile è ancora disponibile per poter fissare un breve contatto telefonico. — Immobiliare Giancani"
+      "giorni_allo_sblocco": 0
     },
     "PCA-b2859c100d": {
       "id": "PCA-b2859c100d",
@@ -39960,11 +40096,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "contattato_permanente": false,
-      "giorni_allo_sblocco": 0,
-      "ai_stato": "privato",
-      "ai_motivo": "Appartamento in vendita",
-      "ai_nome_contatto": "Proprietario Privato",
-      "ai_messaggio_pronto": "Buongiorno, ho visto il Suo annuncio per Appartamento a Agrigento centro città in via callicratide a Agrigento. Collaboro con clienti referenziati realmente interessati alla zona e vorrei chiederLe se l'immobile è ancora disponibile per poter fissare un breve contatto telefonico. — Immobiliare Giancani"
+      "giorni_allo_sblocco": 0
     },
     "PCA-ea3f18832d": {
       "id": "PCA-ea3f18832d",
@@ -40052,11 +40184,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "contattato_permanente": false,
-      "giorni_allo_sblocco": 0,
-      "ai_stato": "privato",
-      "ai_motivo": "vendita appartamento",
-      "ai_nome_contatto": "Proprietario Privato",
-      "ai_messaggio_pronto": "Buongiorno, ho visto il Suo annuncio per Appartamento in vendita a Agrigento. Collaboro con clienti referenziati realmente interessati alla zona e vorrei chiederLe se l'immobile è ancora disponibile per poter fissare un breve contatto telefonico. — Immobiliare Giancani"
+      "giorni_allo_sblocco": 0
     },
     "PCA-0f07c83eff": {
       "id": "PCA-0f07c83eff",
@@ -40100,11 +40228,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "contattato_permanente": false,
-      "giorni_allo_sblocco": 0,
-      "ai_stato": "privato",
-      "ai_motivo": "Appartamento 95 mq",
-      "ai_nome_contatto": "Proprietario Privato",
-      "ai_messaggio_pronto": "Buongiorno, ho visto il Suo annuncio per Appartamento in vendita a Agrigento. Collaboro con clienti referenziati realmente interessati alla zona e vorrei chiederLe se l'immobile è ancora disponibile per poter fissare un breve contatto telefonico. — Immobiliare Giancani"
+      "giorni_allo_sblocco": 0
     },
     "PCA-2fad419e4d": {
       "id": "PCA-2fad419e4d",
@@ -40148,11 +40272,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "contattato_permanente": false,
-      "giorni_allo_sblocco": 0,
-      "ai_stato": "privato",
-      "ai_motivo": "vendita appartamento",
-      "ai_nome_contatto": "Proprietario Privato",
-      "ai_messaggio_pronto": "Buongiorno, ho visto il Suo annuncio per Appartamento in vendita a Agrigento. Collaboro con clienti referenziati realmente interessati alla zona e vorrei chiederLe se l'immobile è ancora disponibile per poter fissare un breve contatto telefonico. — Immobiliare Giancani"
+      "giorni_allo_sblocco": 0
     },
     "PCA-1a33985fac": {
       "id": "PCA-1a33985fac",
@@ -40436,11 +40556,7 @@
       "motivo_sospetto": "",
       "contattato_30gg": false,
       "contattato_permanente": false,
-      "giorni_allo_sblocco": 0,
-      "ai_stato": "privato",
-      "ai_motivo": "Appartamento economico",
-      "ai_nome_contatto": "Proprietario Privato",
-      "ai_messaggio_pronto": "Buongiorno, ho visto il Suo annuncio per Appartamento in vendita a Agrigento. Collaboro con clienti referenziati realmente interessati alla zona e vorrei chiederLe se l'immobile è ancora disponibile per poter fissare un breve contatto telefonico. — Immobiliare Giancani"
+      "giorni_allo_sblocco": 0
     }
   },
   "memoria_invii_30gg": {},
