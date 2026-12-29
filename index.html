@@ -922,20 +922,101 @@ Antonio Giancani
       return 'buonasera 🌙';
     }
 
+    function costruisciRiepilogoImmobile(item) {
+      const cleanStr = (v) => String(v || '').replace(/\s+/g, ' ').trim();
+      const titolo = cleanStr(item.titolo);
+      const tipologia = cleanStr(item.tipologia);
+      const comune = cleanStr(item.comune);
+      const viaZona = cleanStr(item.via_zona);
+      const prezzo = cleanStr(item.prezzo);
+      const mqRaw = cleanStr(item.superficie);
+      const mq = (mqRaw && !/non\s+specificat/i.test(mqRaw)) ? mqRaw.replace(/\bmq\b|\bm2\b|\bm²\b/gi, 'metri quadri') : '';
+
+      const parts = [];
+      let loc = (tipologia && !/immobile$/i.test(tipologia)) ? tipologia : (titolo ? titolo.slice(0, 55) : 'Immobile in vendita');
+      if (comune && !loc.toLowerCase().includes(comune.toLowerCase())) loc += ` a ${comune}`;
+      if (viaZona && !loc.toLowerCase().includes(viaZona.toLowerCase())) loc += ` (${viaZona.slice(0, 38)})`;
+      parts.push(loc);
+      if (mq) parts.push(mq);
+      if (prezzo && !/su\s+richiesta/i.test(prezzo)) parts.push(prezzo);
+
+      const lines = [`• *${parts.join(' — ')}*`];
+      let desc = cleanStr(item.descrizione)
+        .replace(/<[^>]+>/g, ' ')
+        .replace(/https?:\/\/\S+/gi, '')
+        .replace(/(?:\+?39[\s.-]?)?3\d{2}[\s.-]?\d{3}[\s.-]?\d{3,4}/g, '')
+        .replace(/\b(no\s+agenzie|no\s+perditempo|astenersi\s+agenzie|chiamare\s+ore\s+pasti|solo\s+contatto\s+telefonico)\b[^.!?]*[.!?]*/gi, '')
+        .replace(/\s{2,}/g, ' ')
+        .replace(/[\s,.;:]+$/g, '')
+        .trim();
+
+      if (desc.length >= 35) {
+        const tags = [];
+        const checks = [
+          [/\b(\d+)\s*(?:°|º)?\s*piano\b/i, (m) => `${m[1]}° piano`],
+          [/\bpiano\s+terra\b/i, 'piano terra'],
+          [/\bascensor[ei]\b/i, 'ascensore'],
+          [/\b(garage|box\s+auto|posto\s+auto)\b/i, (m) => m[1].toLowerCase()],
+          [/\b(terrazz[oa]|veranda)\b/i, (m) => m[1].toLowerCase()],
+          [/\bgiardino\b/i, 'giardino'],
+          [/\bvista\s+(mare|panoramica)\b/i, (m) => `vista ${m[1].toLowerCase()}`],
+          [/\b(\d+)\s*(?:camere|vani|locali)\b/i, (m) => `${m[1]} vani/camere`],
+          [/\b(\d+)\s*bagn[oi]\b/i, (m) => `${m[1]} bagni`],
+          [/\bristrutturat[oa]\b/i, 'ristrutturato'],
+          [/\b(da\s+ristrutturare|grezzo)\b/i, (m) => m[1].toLowerCase()],
+          [/\b(nuova\s+costruzione|recente\s+costruzione)\b/i, 'recente costruzione'],
+        ];
+        for (const [rx, label] of checks) {
+          const m = desc.match(rx);
+          if (m) {
+            const val = typeof label === 'function' ? label(m) : label;
+            if (!tags.includes(val)) tags.push(val);
+          }
+          if (tags.length >= 5) break;
+        }
+        let estratto = desc;
+        if (estratto.length > 165) {
+          const cut = estratto.slice(0, 165);
+          const lastPunct = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('; '), cut.lastIndexOf(', '));
+          estratto = (lastPunct > 75 ? cut.slice(0, lastPunct) : cut.slice(0, cut.lastIndexOf(' '))).trim() + '…';
+        }
+        if (tags.length >= 2) lines.push(`• Caratteristiche lette: ${tags.join(', ')}`);
+        lines.push(`• Dettagli: "${estratto}"`);
+      }
+      return lines.join('\n');
+    }
+
     function compilaMessaggioPerCliente(item) {
       const ytUrl = getYoutubeUrlConfig();
-      const tpl = getTemplateMessaggioConfig();
-      const nome = (item.nome_privato && item.nome_privato !== 'Proprietario Privato') ? item.nome_privato : 'proprietario';
+      const nomeRaw = String(item.nome_privato || '').trim();
+      const hasNome = nomeRaw && !/proprietario\s+privato|sconosciuto|privato/i.test(nomeRaw);
+      const nome = hasNome ? nomeRaw : 'proprietario';
+      const nomeSaluto = hasNome ? `Sig./Sig.ra ${nomeRaw}` : 'gentile proprietario';
       const salutoOrario = getSalutoOrario();
+      const riepilogo = costruisciRiepilogoImmobile(item);
+      const tplSaved = safeStorageGet('GIANCANI_MSG_PRESENTAZIONE_V5') || '';
+      const tpl = tplSaved || (
+        `{{SALUTO_ORARIO}}, {{NOME_SALUTO}}! Sono Antonio Giancani di *Immobiliare Giancani* (Corso Vittorio Veneto 151, Favara).\n\n` +
+        `Ho letto il Suo annuncio e Le scrivo perché abbiamo *clienti interessati in ricerca in zona* che potrebbero valutare proprio un immobile come il Suo:\n\n` +
+        `{{RIEPILOGO_IMMOBILE}}\n\n` +
+        `Se desidera un supporto concreto per la vendita (visite selezionate, promozione e gestione documenti in sicurezza anche con UniCredit RE Services), può vedere in 1 minuto come lavoriamo:\n` +
+        `🔗 https://tv-immobiliare-giancani.pages.dev/venditoriVistaVerticale.html\n\n` +
+        `Le farebbe piacere sentirci 2 minuti? Mi trova al 320 166 7156.\n— Immobiliare Giancani`
+      );
       let msg = tpl
         .replace(/{{SALUTO_ORARIO}}/g, salutoOrario)
         .replace(/\bbuongiorno\b/i, salutoOrario)
+        .replace(/{{NOME_SALUTO}}/g, nomeSaluto)
         .replace(/{{NOME}}/g, nome)
+        .replace(/{{RIEPILOGO_IMMOBILE}}/g, riepilogo)
         .replace(/{{COMUNE}}/g, item.comune || 'Agrigento')
         .replace(/{{VIA_ZONA}}/g, item.via_zona || item.titolo || '')
-        .replace(/{{METRI_QUADRI}}/g, item.superficie || 'Non specificata')
+        .replace(/{{METRI_QUADRI}}/g, (item.superficie || 'Non specificata').replace(/\bmq\b|\bm2\b|\bm²\b/gi, 'metri quadri'))
         .replace(/{{PREZZO}}/g, item.prezzo || 'Su richiesta')
         .replace(/{{LINK_YOUTUBE}}/g, ytUrl);
+      if (!tpl.includes('{{RIEPILOGO_IMMOBILE}}') && riepilogo) {
+        msg = msg.replace(/\n*(— Immobiliare Giancani\s*)?$/i, `\n\n${riepilogo}\n\n— Immobiliare Giancani`);
+      }
       if (!msg.includes('Immobiliare Giancani')) {
         msg += '\n— Immobiliare Giancani';
       }
