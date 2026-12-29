@@ -922,6 +922,21 @@ Antonio Giancani
       return 'buonasera 🌙';
     }
 
+    function estraiFraseFonteAnnuncio(item) {
+      const rawFonte = String(item.fonte || '').trim();
+      const rawUrl = String(item.url || item.link || '').trim();
+      let url = /^https?:\/\//i.test(rawUrl) ? rawUrl : '';
+      let dominio = '';
+      if (url) {
+        try { dominio = new URL(url).hostname.replace(/^www\./i, ''); } catch (e) {}
+      }
+      const fonte = (rawFonte && !/^privato|manuale|custom$/i.test(rawFonte)) ? rawFonte : dominio;
+      if (fonte && url) return `su *${fonte}* (${url})`;
+      if (fonte) return `su *${fonte}*`;
+      if (url) return `a questo link: ${url}`;
+      return 'online';
+    }
+
     function costruisciRiepilogoImmobile(item) {
       const cleanStr = (v) => String(v || '').replace(/\s+/g, ' ').trim();
       const titolo = cleanStr(item.titolo);
@@ -940,7 +955,7 @@ Antonio Giancani
       if (mq) parts.push(mq);
       if (prezzo && !/su\s+richiesta/i.test(prezzo)) parts.push(prezzo);
 
-      const lines = [`• *${parts.join(' — ')}*`];
+      const lines = [`🏡 *${parts.join(' — ')}*`];
       let desc = cleanStr(item.descrizione)
         .replace(/<[^>]+>/g, ' ')
         .replace(/https?:\/\/\S+/gi, '')
@@ -980,8 +995,8 @@ Antonio Giancani
           const lastPunct = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('; '), cut.lastIndexOf(', '));
           estratto = (lastPunct > 75 ? cut.slice(0, lastPunct) : cut.slice(0, cut.lastIndexOf(' '))).trim() + '…';
         }
-        if (tags.length >= 2) lines.push(`• Caratteristiche lette: ${tags.join(', ')}`);
-        lines.push(`• Dettagli: "${estratto}"`);
+        if (tags.length >= 2) lines.push(`✨ Caratteristiche lette: ${tags.join(', ')}`);
+        lines.push(`📝 Dettagli: "${estratto}"`);
       }
       return lines.join('\n');
     }
@@ -994,20 +1009,24 @@ Antonio Giancani
       const nomeSaluto = hasNome ? `Sig./Sig.ra ${nomeRaw}` : 'gentile proprietario';
       const salutoOrario = getSalutoOrario();
       const riepilogo = costruisciRiepilogoImmobile(item);
-      const tplSaved = safeStorageGet('GIANCANI_MSG_PRESENTAZIONE_V5') || '';
+      const fraseFonte = estraiFraseFonteAnnuncio(item);
+      const tplSaved = safeStorageGet('GIANCANI_MSG_PRESENTAZIONE_V6') || '';
       const tpl = tplSaved || (
-        `{{SALUTO_ORARIO}}, {{NOME_SALUTO}}! Sono Antonio Giancani di *Immobiliare Giancani* (Corso Vittorio Veneto 151, Favara).\n\n` +
-        `Ho letto il Suo annuncio e Le scrivo perché abbiamo *clienti interessati in ricerca in zona* che potrebbero valutare proprio un immobile come il Suo:\n\n` +
+        `👋 {{SALUTO_ORARIO}}, {{NOME_SALUTO}}! Sono Antonio Giancani dell'agenzia *Immobiliare Giancani* 📍 (Corso Vittorio Veneto 151, Favara).\n\n` +
+        `🔎 Ho letto il Suo annuncio {{FRASE_FONTE}} e Le scrivo perché abbiamo *degli interessati e possibili acquirenti* in ricerca in zona che potrebbero valutare proprio un immobile come il Suo:\n\n` +
         `{{RIEPILOGO_IMMOBILE}}\n\n` +
-        `Se desidera un supporto concreto per la vendita (visite selezionate, promozione e gestione documenti in sicurezza anche con UniCredit RE Services), può vedere in 1 minuto come lavoriamo:\n` +
+        `🤝 Se desidera un supporto concreto per la vendita (visite selezionate, promozione e gestione documenti in sicurezza anche con UniCredit RE Services), può vedere in 1 minuto come lavoriamo:\n` +
         `🔗 https://tv-immobiliare-giancani.pages.dev/venditoriVistaVerticale.html\n\n` +
-        `Le farebbe piacere sentirci 2 minuti? Mi trova al 320 166 7156.\n— Immobiliare Giancani`
+        `📞 Le farebbe piacere sentirci 2 minuti? Mi trova al 320 166 7156.\n— Immobiliare Giancani`
       );
       let msg = tpl
         .replace(/{{SALUTO_ORARIO}}/g, salutoOrario)
         .replace(/\bbuongiorno\b/i, salutoOrario)
         .replace(/{{NOME_SALUTO}}/g, nomeSaluto)
         .replace(/{{NOME}}/g, nome)
+        .replace(/{{FRASE_FONTE}}/g, fraseFonte)
+        .replace(/{{FONTE_ANNUNCIO}}/g, String(item.fonte || '').trim())
+        .replace(/{{LINK_ANNUNCIO}}/g, String(item.url || item.link || '').trim())
         .replace(/{{RIEPILOGO_IMMOBILE}}/g, riepilogo)
         .replace(/{{COMUNE}}/g, item.comune || 'Agrigento')
         .replace(/{{VIA_ZONA}}/g, item.via_zona || item.titolo || '')
